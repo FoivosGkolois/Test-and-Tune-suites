@@ -1,0 +1,33 @@
+VALIDATION REPORT
+
+Baseline reviewed:
+- Thesis_master(8)
+- branch rescue/sensor-stability-20260711
+- commit 9ef96555904102aca72d3b0fa4654ead71c4e5ba
+
+Checks performed:
+1. Python py_compile:
+   PASS — host/observer_runtime.py
+   PASS — host/run_observed_mode_1.py
+
+2. Offline evidence analysis and packaging:
+   PASS — state-propagation conflict rule detected from synthetic evidence
+   PASS — output session folder contained exactly one ZIP
+   PASS — evidence_report.txt, summary.txt and raw_serial.jsonl packaged
+
+3. Firmware C++ compile/link with Arduino/Wire stubs:
+   PASS — all copied ExoStm32Core source units
+   PASS — full_runtime_observability.ino
+
+4. Current master regression tests:
+   60 passed
+   - test_protocol_v2.py
+   - test_protocol_v2_trial_logger.py
+   - test_system_control_runtime.py
+   - test_gui_communication_status_model.py
+
+Not performed:
+- Arduino board-specific compile
+- COM3 hardware run
+- Real GUI trial
+- Motor-enable bench phase

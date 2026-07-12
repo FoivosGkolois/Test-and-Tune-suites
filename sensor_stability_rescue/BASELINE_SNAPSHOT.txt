@@ -1,0 +1,18 @@
+BASELINE SNAPSHOT
+branch=rescue/sensor-stability-20260711
+commit=9ef96555904102aca72d3b0fa4654ead71c4e5ba
+working_tree=clean
+
+Copied production files (original SHA-256):
+2bc0f7a2d28c0c2874ad48e2fde269eceab6b5f0b29ccd2609c9850b2216cfd6  device/stm32_firmware/libraries/ExoStm32Core/src/sensor_readout.h
+5d44eafbaf12b740a34dd26c81ec3ca6cf848edf85e40846de520193befddf95  device/stm32_firmware/libraries/ExoStm32Core/src/sensor_readout.cpp
+665547fe048e4434ed8867985c65223d51d2c1183e68147d0557024e8e844a5d  device/stm32_firmware/libraries/ExoStm32Core/src/as5600_encoder_service.h
+6ea7239e8da1212bc8261357b792692a046b3c7cb805f5171ec39456ddcadc78  device/stm32_firmware/libraries/ExoStm32Core/src/as5600_encoder_service.cpp
+d6c47fe97107a30e44acaa59c73c6394f1579aedbfcb3f94c11096116b9e042d  device/stm32_firmware/libraries/ExoStm32Core/src/config.h
+
+Diagnostic-only change to copied snapshot:
+- as5600_encoder_service.h/.cpp add getLastAs5600FrameResult().
+- This accessor records the exact AS5600 result already returned by readAs5600EncoderForFrame().
+- It does not change bus transactions, recovery thresholds, readiness logic, or production files.
+
+No files inside Thesis_master were modified.

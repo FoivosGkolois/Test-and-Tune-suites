@@ -1,0 +1,35 @@
+VALIDATION REPORT
+=================
+
+Baseline verification
+- Source archive: Thesis_master(8).zip
+- Git branch: rescue/sensor-stability-20260711
+- Git commit: 9ef96555904102aca72d3b0fa4654ead71c4e5ba
+- Extracted master working tree: clean before and after suite creation
+
+Host runner checks
+- Python syntax compilation: PASS
+- CLI/help argument validation: PASS
+- Structured SAMPLE parser: PASS
+- 100 Hz rate calculation: PASS
+- Missing-index detection: PASS
+- Sensor failure counting and PASS/FAIL logic: PASS
+- COM release is protected by finally on normal exit, Ctrl+C, timeout, and exception
+
+Firmware checks
+- C++ compilation of sketch and copied production sensor units against Arduino/Wire stubs: PASS
+- Full stub link with setup()/loop(): PASS
+- One sketch supports all four requested modes
+- Raw modes do not call runtime bus recovery/restart/reconfiguration
+- PRODUCTION_RECOVERY calls copied exo::initializeSensorReadout() and exo::readSensors(sample_index)
+- Motor driver code is not included or initialized
+- Motor-enable D8 is forced LOW
+- No nonzero q-voltage command exists in the diagnostic
+
+Not performed in this environment
+- Real Arduino board-core compilation
+- Upload to hardware
+- COM3 acquisition
+- Physical sensor/power-cycle validation
+
+These remaining checks require the user's Arduino board and connected sensors.

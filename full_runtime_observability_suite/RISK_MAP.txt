@@ -1,0 +1,32 @@
+FULL RUNTIME OBSERVABILITY — COMPACT RISK MAP
+
+1. AFFECTED AREAS
+- Standalone copied STM32 firmware core only.
+- Standalone Python launcher/wrappers only.
+- Read-only imports from current Thesis_master.
+
+2. INVARIANTS
+- Fixed TELEM/STATE schema.
+- Existing handshake and command protocol.
+- Existing sensor acquisition and recovery decisions.
+- Existing GUI actions, recorder outputs, and safety gating.
+- No second process opens COM3.
+
+3. HARDWARE ASSUMPTIONS
+- UNO R4 WiFi / active board uses the same pins and Wire/Wire1 map as the baseline.
+- Thigh 0x6A and shank 0x6B are on Wire1; AS5600 0x36 is on Wire.
+- Optional Motor Enable phase is bench-only and mechanically unloaded.
+
+4. AUTOMATIC CHECKS
+- Python syntax/import checks.
+- Offline evidence-rule self-test.
+- C++ compile/link using Arduino/Wire stubs.
+- Relevant master regression tests.
+- Output-folder rule: one session folder containing one ZIP.
+
+5. HARDWARE CHECKS
+- Real Arduino compilation.
+- Real COM3 handshake.
+- Real GUI operation and trial recording.
+- Sensor-drop reproduction.
+- Optional safe bench motor-enable phase.
