@@ -1,0 +1,26 @@
+{
+  "saved_at": "2026-07-09T17:35:46",
+  "application": "MotorSuite V14.9.7 — Guided Search-Based Winch Characterization",
+  "source": "gui_close",
+  "parameters": {
+    "Position Kp": "0.03",
+    "Position Ki": "0",
+    "Position Kd": "0",
+    "Velocity Kp": "0",
+    "Velocity Ki": "0",
+    "Velocity Kd": "0",
+    "Max Position Correction Voltage": "0.2",
+    "Max Velocity Correction Voltage": "0",
+    "Position Integral Limit": "0",
+    "Velocity Integral Limit": "0",
+    "Position Deadband": "0.02",
+    "Velocity Deadband": "0",
+    "Position Derivative Filter Tau": "0",
+    "Velocity Derivative Filter Tau": "0",
+    "Feedforward Voltage": "0",
+    "Drive Floor Voltage": "0",
+    "Q-command Slew Rate": "0.5",
+    "Control Sign": "-1"
+  },
+  "bulk_input_text": "Position Kp: 0.03\nPosition Ki: 0\nPosition Kd: 0\nVelocity Kp: 0\nVelocity Ki: 0\nVelocity Kd: 0\nMax Position Correction Voltage: 0.2\nMax Velocity Correction Voltage: 0\nPosition Integral Limit: 0\nVelocity Integral Limit: 0\nPosition Deadband: 0.02\nVelocity Deadband: 0\nPosition Derivative Filter Tau: 0\nVelocity Derivative Filter Tau: 0\nFeedforward Voltage: 0\nDrive Floor Voltage: 0\nQ-command Slew Rate: 0.5\nControl Sign: -1\n"
+}
