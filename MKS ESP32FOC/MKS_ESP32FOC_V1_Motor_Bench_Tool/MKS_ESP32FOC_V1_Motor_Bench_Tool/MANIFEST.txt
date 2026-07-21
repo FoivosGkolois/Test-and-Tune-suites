@@ -1,0 +1,30 @@
+MAIN USER FILES
+- manual.txt
+- README.md
+- 00_INSTALL.bat
+- 01_RUN_GUI.bat
+- 02_RUN_DEMO.bat
+- 03_RUN_TESTS.bat
+
+MAIN FIRMWARE
+- firmware/MKS_Motor_Bench/MKS_Motor_Bench.ino
+- firmware/MKS_Motor_Bench/BenchPid.h
+- firmware/MKS_Motor_Bench/bench_common.h
+
+HOST TOOL
+- pc/mks_motor_bench_gui.py
+- pc/protocol.py
+- pc/session_logger.py
+- pc/tests/*
+
+RETAINED ISOLATED VALIDATION
+- firmware/validation/01_encoder_monitor
+- firmware/validation/02_current_sense_zero
+- firmware/validation/03_voltage_foc
+- firmware/validation/04_current_foc
+
+OUTPUT
+- logs/<new session>/telemetry.csv
+- logs/<new session>/events.log
+- logs/<new session>/raw_serial.log
+- logs/<new session>/metadata.json

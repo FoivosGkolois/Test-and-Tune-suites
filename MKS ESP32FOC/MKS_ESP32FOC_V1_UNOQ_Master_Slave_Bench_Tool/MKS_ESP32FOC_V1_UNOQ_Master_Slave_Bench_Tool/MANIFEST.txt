@@ -1,0 +1,39 @@
+MKS ESP32FOC V1 + UNO Q MASTER-SLAVE BENCH TOOL
+
+ROOT FILES
+- manual.txt                         Simple Greek usage guide
+- README.md                          Overview
+- 00_INSTALL.bat                     Install Python requirements
+- 01_RUN_GUI.bat                     Run hardware GUI; select UNO Q COM port
+- 02_RUN_DEMO.bat                    Run no-hardware demonstration
+- 03_RUN_TESTS.bat                   Run Python tests
+- requirements.txt                   pyserial + pytest
+
+FIRMWARE
+- firmware/MKS_Slave_Node/MKS_Slave_Node.ino
+- firmware/MKS_Slave_Node/CalibrationStore.h
+- firmware/MKS_Slave_Node/node_common.h
+- firmware/UNO_Q_Master_Bench/UNO_Q_Master_Bench.ino
+- firmware/UNO_Q_Master_Bench/BenchPid.h
+- firmware/UNO_Q_Master_Bench/master_common.h
+
+OPTIONAL ISOLATED VALIDATION
+- firmware/validation/01_encoder_monitor/
+- firmware/validation/02_current_sense_zero/
+- firmware/validation/03_voltage_foc/
+- firmware/validation/04_current_foc/
+
+PC
+- pc/mks_unoq_bench_gui.py           Main GUI
+- pc/unoq_mks_bench_gui.py           Compatibility launcher
+- pc/protocol.py                     PC-to-UNO Q parser/encoder
+- pc/session_logger.py               CSV/raw/event/metadata logger
+- pc/tests/                           Automated host and contract checks
+
+DOCUMENTATION
+- docs/ARCHITECTURE.md
+- docs/PROTOCOL.md
+- docs/FINAL_INTEGRATION_MAPPING.md
+
+OUTPUT
+- logs/                               One folder per GUI session
