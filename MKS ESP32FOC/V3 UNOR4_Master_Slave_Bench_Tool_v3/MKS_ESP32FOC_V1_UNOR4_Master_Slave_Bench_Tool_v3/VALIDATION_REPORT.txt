@@ -1,0 +1,24 @@
+VALIDATION REPORT - UNO R4 + MKS Unified Bench Tool v3
+
+Completed automatic checks:
+- Python compileall: PASS
+- pytest: 17 passed
+- MKS firmware C++ syntax with Arduino/SimpleFOC API stubs: PASS
+- UNO R4 master firmware C++ syntax with Arduino API stubs: PASS
+- all 8 direct GUI views startup: PASS
+- master full GUI demo startup: PASS
+- exactly one permanent MKS .ino and one permanent UNO R4 .ino: PASS
+- direct USB and UART master exclusive ownership present: PASS
+- 24 V default and 12-24 V GUI configuration present: PASS
+- active firmware/GUI contain no AS5600 magnet-strength logic: PASS
+- legacy MKS telemetry/config compatibility prefixes preserved: PASS
+
+Not performed here:
+- real Arduino IDE compile against the installed ESP32 and UNO R4 cores
+- physical upload
+- powered motor test
+- current-sense validation on the actual MKS board
+- calibration persistence after real power cycle
+- UART wiring and disconnect tests
+
+Do not treat the package as hardware-validated until those manual tests pass.

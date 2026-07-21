@@ -1,0 +1,120 @@
+
+
+
+
+
+
+
+Started logging.
+16:50:27.605691 Language server launched with arguments:
+16:50:27.605691   arg[0] = c:\Program Files\Arduino IDE\resources\app\lib\backend\resources\arduino-language-server.exe
+16:50:27.605691   arg[1] = -clangd
+16:50:27.606195   arg[2] = c:\Program Files\Arduino IDE\resources\app\lib\backend\resources\clangd.exe
+16:50:27.606195   arg[3] = -cli-daemon-addr
+16:50:27.606195   arg[4] = localhost:53703
+16:50:27.606195   arg[5] = -cli-daemon-instance
+16:50:27.606195   arg[6] = 1
+16:50:27.606195   arg[7] = -fqbn
+16:50:27.607255   arg[8] = esp32:esp32:esp32:UploadSpeed=921600,CPUFreq=240,FlashFreq=80,FlashMode=qio,FlashSize=4M,PartitionScheme=default,DebugLevel=none,PSRAM=disabled,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default
+16:50:27.608169   arg[9] = -skip-libraries-discovery-on-rebuild
+16:50:27.608169   arg[10] = -board-name
+16:50:27.608169   arg[11] = ESP32 Dev Module
+16:50:27.608169   arg[12] = -no-real-time-diagnostics
+16:50:27.608169   arg[13] = -log
+16:50:27.608169   arg[14] = -logpath
+16:50:27.608169   arg[15] = c:\Users\Spade\Desktop\Test-and-Tune-suites\MKS ESP32FOC\V3 UNOR4_Master_Slave_Bench_Tool_v3\MKS_ESP32FOC_V1_UNOR4_Master_Slave_Bench_Tool_v3\firmware\MKS_Slave_Node
+16:50:27.616940 logging to c:\Users\Spade\Desktop\Test-and-Tune-suites\MKS ESP32FOC\V3 UNOR4_Master_Slave_Bench_Tool_v3\MKS_ESP32FOC_V1_UNOR4_Master_Slave_Bench_Tool_v3\firmware\MKS_Slave_Node\inols.log
+16:50:27.653511 [97mLS: : Initial board configuration: esp32:esp32:esp32:UploadSpeed=921600,CPUFreq=240,FlashFreq=80,FlashMode=qio,FlashSize=4M,PartitionScheme=default,DebugLevel=none,PSRAM=disabled,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default[0m
+16:50:27.653511 [97mLS: : arduino-language-server.exe Version: 0.0.0-git Commit:  Date: [0m
+16:50:27.653511 [97mLS: : Language server temp directory: C:\Users\Spade\AppData\Local\Temp\arduino-language-server1346011768[0m
+16:50:27.654510 [97mLS: : Language server build path: C:\Users\Spade\AppData\Local\Temp\arduino-language-server1346011768\build[0m
+16:50:27.654510 [97mLS: : Language server build sketch root: C:\Users\Spade\AppData\Local\Temp\arduino-language-server1346011768\build\sketch[0m
+16:50:27.654510 [97mLS: : Language server FULL build path: C:\Users\Spade\AppData\Local\Temp\arduino-language-server1346011768\fullbuild[0m
+16:50:27.655868 IN Elapsed: 736.2µs
+16:50:27.656372 [92mIDE --> LS REQU initialize 0[0m
+16:50:27.659364 [92m                initialize 0: [93mwrite-locked[0m[0m
+16:50:27.664396 [92m                initialize 0: [93mwrite-unlocked[0m[0m
+16:50:27.665676 [96mINIT --- : initializing workbench: file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/MKS%20ESP32FOC/V3%20UNOR4_Master_Slave_Bench_Tool_v3/MKS_ESP32FOC_V1_UNOR4_Master_Slave_Bench_Tool_v3/firmware/MKS_Slave_Node[0m
+16:50:27.665676 [96mINIT --- : [93mread-locked[0m[0m
+16:50:27.665676 [96mINIT --- : [93mread-unlocked[0m[0m
+16:50:27.667056 [92m                initialize 0: initialization parameters: {"capabilities":{"textDocumentSync":{"openClose":true,"change":2,"save":{"includeText":true}},"completionProvider":{"triggerCharacters":[".","\u003c","\u003e",":","\"","/"],"allCommitCharacters":[" ","\t","(",")","[","]","{","}","\u003c","\u003e",":",";",",","+","-","/","*","%","^","\u0026","#","?",".","=","\"","'","|"],"completionItem":{}},"hoverProvider":{},"signatureHelpProvider":{"triggerCharacters":["(",","]},"definitionProvider":{},"documentHighlightProvider":{},"documentSymbolProvider":{},"codeActionProvider":{"codeActionKinds":["quickfix","refactor","info"]},"documentFormattingProvider":{},"documentRangeFormattingProvider":{},"documentOnTypeFormattingProvider":{"firstTriggerCharacter":"\n"},"renameProvider":{},"executeCommandProvider":{"commands":["clangd.applyFix","clangd.applyTweak"]},"workspaceSymbolProvider":{}},"serverInfo":{"name":"arduino-language-server","version":"0.0.0-git"}}[0m
+16:50:27.667056 [32mIDE <-- LS RESP initialize 0[0m
+16:50:27.667808 OUT Elapsed: 751.8µs
+16:50:27.675284 [96mINIT --- : Running build with: {
+  "instance": {
+    "id": 1
+  },
+  "fqbn": "esp32:esp32:esp32:UploadSpeed=921600,CPUFreq=240,FlashFreq=80,FlashMode=qio,FlashSize=4M,PartitionScheme=default,DebugLevel=none,PSRAM=disabled,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default",
+  "sketch_path": "C:\\Users\\Spade\\Desktop\\Test-and-Tune-suites\\MKS ESP32FOC\\V3 UNOR4_Master_Slave_Bench_Tool_v3\\MKS_ESP32FOC_V1_UNOR4_Master_Slave_Bench_Tool_v3\\firmware\\MKS_Slave_Node",
+  "build_path": "C:\\Users\\Spade\\AppData\\Local\\Temp\\arduino-language-server1346011768\\fullbuild",
+  "verbose": true,
+  "create_compilation_database_only": true
+}[0m
+16:50:27.683364 IN Elapsed: 15.5562ms
+16:50:27.683364 [92mIDE --> LS NOTIF initialized[0m
+16:50:27.683364 [92m                 initialized: Notification is not propagated to clangd[0m
+16:50:27.683364 IN Elapsed: 0s
+16:50:27.686980 [92mIDE --> LS NOTIF textDocument/didOpen[0m
+16:50:27.688490 [92m                 textDocument/didOpen: [93mwrite-locked[0m[0m
+16:50:27.688490 [92m                 textDocument/didOpen: (throttled: waiting for clangd)[0m
+16:50:27.688490 [92m                 textDocument/didOpen: [93munlocked (waiting clangd)[0m[0m
+
+
+
+
+
+
+
+Started logging.
+16:52:20.292920 Language server launched with arguments:
+16:52:20.292920   arg[0] = c:\Program Files\Arduino IDE\resources\app\lib\backend\resources\arduino-language-server.exe
+16:52:20.292920   arg[1] = -clangd
+16:52:20.292920   arg[2] = c:\Program Files\Arduino IDE\resources\app\lib\backend\resources\clangd.exe
+16:52:20.292920   arg[3] = -cli-daemon-addr
+16:52:20.292920   arg[4] = localhost:54019
+16:52:20.292920   arg[5] = -cli-daemon-instance
+16:52:20.292920   arg[6] = 1
+16:52:20.292920   arg[7] = -fqbn
+16:52:20.292920   arg[8] = esp32:esp32:esp32:UploadSpeed=115200,CPUFreq=240,FlashFreq=80,FlashMode=qio,FlashSize=4M,PartitionScheme=default,DebugLevel=none,PSRAM=disabled,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default
+16:52:20.292920   arg[9] = -skip-libraries-discovery-on-rebuild
+16:52:20.292920   arg[10] = -board-name
+16:52:20.292920   arg[11] = ESP32 Dev Module
+16:52:20.293918   arg[12] = -no-real-time-diagnostics
+16:52:20.293918   arg[13] = -log
+16:52:20.293918   arg[14] = -logpath
+16:52:20.293918   arg[15] = c:\Users\Spade\Desktop\Test-and-Tune-suites\MKS ESP32FOC\V3 UNOR4_Master_Slave_Bench_Tool_v3\MKS_ESP32FOC_V1_UNOR4_Master_Slave_Bench_Tool_v3\firmware\MKS_Slave_Node
+16:52:20.293918 logging to c:\Users\Spade\Desktop\Test-and-Tune-suites\MKS ESP32FOC\V3 UNOR4_Master_Slave_Bench_Tool_v3\MKS_ESP32FOC_V1_UNOR4_Master_Slave_Bench_Tool_v3\firmware\MKS_Slave_Node\inols.log
+16:52:20.305912 [97mLS: : Initial board configuration: esp32:esp32:esp32:UploadSpeed=115200,CPUFreq=240,FlashFreq=80,FlashMode=qio,FlashSize=4M,PartitionScheme=default,DebugLevel=none,PSRAM=disabled,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default[0m
+16:52:20.305912 [97mLS: : arduino-language-server.exe Version: 0.0.0-git Commit:  Date: [0m
+16:52:20.305912 [97mLS: : Language server temp directory: C:\Users\Spade\AppData\Local\Temp\arduino-language-server3522543078[0m
+16:52:20.305912 [97mLS: : Language server build path: C:\Users\Spade\AppData\Local\Temp\arduino-language-server3522543078\build[0m
+16:52:20.305912 [97mLS: : Language server build sketch root: C:\Users\Spade\AppData\Local\Temp\arduino-language-server3522543078\build\sketch[0m
+16:52:20.305912 [97mLS: : Language server FULL build path: C:\Users\Spade\AppData\Local\Temp\arduino-language-server3522543078\fullbuild[0m
+16:52:20.308314 IN Elapsed: 0s
+16:52:20.309315 [92mIDE --> LS REQU initialize 0[0m
+16:52:20.312312 [92m                initialize 0: [93mwrite-locked[0m[0m
+16:52:20.319310 [92m                initialize 0: [93mwrite-unlocked[0m[0m
+16:52:20.321307 [92m                initialize 0: initialization parameters: {"capabilities":{"textDocumentSync":{"openClose":true,"change":2,"save":{"includeText":true}},"completionProvider":{"triggerCharacters":[".","\u003c","\u003e",":","\"","/"],"allCommitCharacters":[" ","\t","(",")","[","]","{","}","\u003c","\u003e",":",";",",","+","-","/","*","%","^","\u0026","#","?",".","=","\"","'","|"],"completionItem":{}},"hoverProvider":{},"signatureHelpProvider":{"triggerCharacters":["(",","]},"definitionProvider":{},"documentHighlightProvider":{},"documentSymbolProvider":{},"codeActionProvider":{"codeActionKinds":["quickfix","refactor","info"]},"documentFormattingProvider":{},"documentRangeFormattingProvider":{},"documentOnTypeFormattingProvider":{"firstTriggerCharacter":"\n"},"renameProvider":{},"executeCommandProvider":{"commands":["clangd.applyFix","clangd.applyTweak"]},"workspaceSymbolProvider":{}},"serverInfo":{"name":"arduino-language-server","version":"0.0.0-git"}}[0m
+16:52:20.321307 [32mIDE <-- LS RESP initialize 0[0m
+16:52:20.322309 OUT Elapsed: 0s
+16:52:20.325321 [96mINIT --- : initializing workbench: file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/MKS%20ESP32FOC/V3%20UNOR4_Master_Slave_Bench_Tool_v3/MKS_ESP32FOC_V1_UNOR4_Master_Slave_Bench_Tool_v3/firmware/MKS_Slave_Node[0m
+16:52:20.325321 [96mINIT --- : [93mread-locked[0m[0m
+16:52:20.326321 [96mINIT --- : [93mread-unlocked[0m[0m
+16:52:20.390547 IN Elapsed: 67.24ms
+16:52:20.391052 [92mIDE --> LS NOTIF initialized[0m
+16:52:20.391052 [92m                 initialized: Notification is not propagated to clangd[0m
+16:52:20.391052 IN Elapsed: 0s
+16:52:20.392056 [92mIDE --> LS NOTIF textDocument/didOpen[0m
+16:52:20.393056 [92m                 textDocument/didOpen: [93mwrite-locked[0m[0m
+16:52:20.393056 [92m                 textDocument/didOpen: (throttled: waiting for clangd)[0m
+16:52:20.393056 [92m                 textDocument/didOpen: [93munlocked (waiting clangd)[0m[0m
+16:52:20.657104 [96mINIT --- : Running build with: {
+  "instance": {
+    "id": 1
+  },
+  "fqbn": "esp32:esp32:esp32:UploadSpeed=115200,CPUFreq=240,FlashFreq=80,FlashMode=qio,FlashSize=4M,PartitionScheme=default,DebugLevel=none,PSRAM=disabled,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default",
+  "sketch_path": "C:\\Users\\Spade\\Desktop\\Test-and-Tune-suites\\MKS ESP32FOC\\V3 UNOR4_Master_Slave_Bench_Tool_v3\\MKS_ESP32FOC_V1_UNOR4_Master_Slave_Bench_Tool_v3\\firmware\\MKS_Slave_Node",
+  "build_path": "C:\\Users\\Spade\\AppData\\Local\\Temp\\arduino-language-server3522543078\\fullbuild",
+  "verbose": true,
+  "create_compilation_database_only": true
+}[0m
