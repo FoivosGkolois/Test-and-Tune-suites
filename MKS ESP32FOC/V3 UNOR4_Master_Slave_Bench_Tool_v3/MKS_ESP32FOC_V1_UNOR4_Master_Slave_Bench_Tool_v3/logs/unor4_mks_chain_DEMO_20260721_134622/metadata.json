@@ -1,9 +1,0 @@
-{
-  "created_at": "2026-07-21T13:46:22",
-  "port": "DEMO",
-  "demo": true,
-  "tool": "UNO R4 + MKS Master-Slave Motor Bench Tool",
-  "protocol_version": "4.0.0",
-  "firmware_version": "4.0.0",
-  "capabilities": "UNOR4_MASTER;MKS_SLAVE;ONE_TIME_CAL;TORQUE;VELOCITY;POSITION;DEMO"
-}
