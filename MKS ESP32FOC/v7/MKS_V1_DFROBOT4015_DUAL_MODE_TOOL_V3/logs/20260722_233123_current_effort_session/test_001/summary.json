@@ -1,0 +1,16 @@
+{
+  "id": 7,
+  "name": "CURRENT_BENCH",
+  "result": "COMPLETE",
+  "reason": "SEQUENCE_COMPLETE",
+  "samples": 1682,
+  "mean_iq_user_a": NaN,
+  "mean_id_a": NaN,
+  "mae_iq_a": NaN,
+  "peak_dq_a": 0.2255277,
+  "plus_mean_iq_a": 0.1985625,
+  "plus_mean_id_a": 0.0015853,
+  "minus_mean_iq_a": -0.1984727,
+  "minus_mean_id_a": 0.0034282,
+  "completed_normally": true
+}

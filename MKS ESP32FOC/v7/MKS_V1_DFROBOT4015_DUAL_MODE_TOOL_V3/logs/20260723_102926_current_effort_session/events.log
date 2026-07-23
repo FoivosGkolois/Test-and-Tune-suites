@@ -1,0 +1,5 @@
+2026-07-23T10:29:47.505 CONNECTED COM6
+2026-07-23T10:29:47.528 HELLO,firmware=MKS_V1_DUAL_MODE_TOOL_V3,board=MKS_ESP32_FOC_V1_M0,motor=DFROBOT_4015_11PP,simplefoc=2.4.0,modes=VOLTAGE_CURRENT
+2026-07-23T10:29:47.529 ACK,id=1,name=HELLO,detail=OK
+2026-07-23T10:29:47.559 STATUS,state=PREINIT,test=NONE,initialized=0,runtime_started=0,motor_enabled=0,loop_hz=0.00,missed_ticks=0
+2026-07-23T10:29:47.560 ACK,id=2,name=STATUS,detail=OK
