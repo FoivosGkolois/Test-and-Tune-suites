@@ -1,0 +1,1210 @@
+
+
+
+
+
+
+
+Started logging.
+15:14:43.493623 Language server launched with arguments:
+15:14:43.493623   arg[0] = c:\Program Files\Arduino IDE\resources\app\lib\backend\resources\arduino-language-server.exe
+15:14:43.493623   arg[1] = -clangd
+15:14:43.493623   arg[2] = c:\Program Files\Arduino IDE\resources\app\lib\backend\resources\clangd.exe
+15:14:43.493623   arg[3] = -cli-daemon-addr
+15:14:43.493623   arg[4] = localhost:61302
+15:14:43.493623   arg[5] = -cli-daemon-instance
+15:14:43.493623   arg[6] = 1
+15:14:43.493623   arg[7] = -fqbn
+15:14:43.493623   arg[8] = arduino:renesas_uno:unor4wifi
+15:14:43.493623   arg[9] = -skip-libraries-discovery-on-rebuild
+15:14:43.493623   arg[10] = -board-name
+15:14:43.493623   arg[11] = Arduino UNO R4 WiFi
+15:14:43.519380   arg[12] = -no-real-time-diagnostics
+15:14:43.519887   arg[13] = -log
+15:14:43.519887   arg[14] = -logpath
+15:14:43.519887   arg[15] = c:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test
+15:14:43.523018 logging to c:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\inols.log
+15:14:43.574818 [97mLS: : Initial board configuration: arduino:renesas_uno:unor4wifi[0m
+15:14:43.574818 [97mLS: : arduino-language-server.exe Version: 0.0.0-git Commit:  Date: [0m
+15:14:43.574818 [97mLS: : Language server temp directory: C:\Users\Spade\AppData\Local\Temp\arduino-language-server3891064008[0m
+15:14:43.574818 [97mLS: : Language server build path: C:\Users\Spade\AppData\Local\Temp\arduino-language-server3891064008\build[0m
+15:14:43.574818 [97mLS: : Language server build sketch root: C:\Users\Spade\AppData\Local\Temp\arduino-language-server3891064008\build\sketch[0m
+15:14:43.574818 [97mLS: : Language server FULL build path: C:\Users\Spade\AppData\Local\Temp\arduino-language-server3891064008\fullbuild[0m
+15:14:43.579989 IN Elapsed: 4.5775ms
+15:14:43.580473 [92mIDE --> LS REQU initialize 0[0m
+15:14:43.580977 [92m                initialize 0: [93mwrite-locked[0m[0m
+15:14:43.584935 [92m                initialize 0: [93mwrite-unlocked[0m[0m
+15:14:43.584935 [92m                initialize 0: initialization parameters: {"capabilities":{"textDocumentSync":{"openClose":true,"change":2,"save":{"includeText":true}},"completionProvider":{"triggerCharacters":[".","\u003c","\u003e",":","\"","/"],"allCommitCharacters":[" ","\t","(",")","[","]","{","}","\u003c","\u003e",":",";",",","+","-","/","*","%","^","\u0026","#","?",".","=","\"","'","|"],"completionItem":{}},"hoverProvider":{},"signatureHelpProvider":{"triggerCharacters":["(",","]},"definitionProvider":{},"documentHighlightProvider":{},"documentSymbolProvider":{},"codeActionProvider":{"codeActionKinds":["quickfix","refactor","info"]},"documentFormattingProvider":{},"documentRangeFormattingProvider":{},"documentOnTypeFormattingProvider":{"firstTriggerCharacter":"\n"},"renameProvider":{},"executeCommandProvider":{"commands":["clangd.applyFix","clangd.applyTweak"]},"workspaceSymbolProvider":{}},"serverInfo":{"name":"arduino-language-server","version":"0.0.0-git"}}[0m
+15:14:43.584935 [32mIDE <-- LS RESP initialize 0[0m
+15:14:43.584935 OUT Elapsed: 0s
+15:14:43.596734 [96mINIT --- : initializing workbench: file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test[0m
+15:14:43.596734 [96mINIT --- : [93mread-locked[0m[0m
+15:14:43.597241 [96mINIT --- : [93mread-unlocked[0m[0m
+15:14:43.615794 IN Elapsed: 30.8592ms
+15:14:43.615794 [92mIDE --> LS NOTIF initialized[0m
+15:14:43.616302 [92m                 initialized: Notification is not propagated to clangd[0m
+15:14:43.616302 IN Elapsed: 0s
+15:14:43.616302 [92mIDE --> LS NOTIF textDocument/didOpen[0m
+15:14:43.616302 [92m                 textDocument/didOpen: [93mwrite-locked[0m[0m
+15:14:43.616302 [92m                 textDocument/didOpen: (throttled: waiting for clangd)[0m
+15:14:43.616302 [92m                 textDocument/didOpen: [93munlocked (waiting clangd)[0m[0m
+15:14:43.637389 [96mINIT --- : Running build with: {
+  "instance": {
+    "id": 1
+  },
+  "fqbn": "arduino:renesas_uno:unor4wifi",
+  "sketch_path": "C:\\Users\\Spade\\Desktop\\Test-and-Tune-suites\\olimex_dual_emg_rms_only_stable\\olimex_dual_emg_smooth\\olimex_test",
+  "build_path": "C:\\Users\\Spade\\AppData\\Local\\Temp\\arduino-language-server3891064008\\fullbuild",
+  "verbose": true,
+  "create_compilation_database_only": true
+}[0m
+15:14:49.603866 [96mINIT --- : Compile successful![0m
+15:14:49.616908 [96mINIT --- : Updated 'libraries.cache'. Copied: C:\Users\Spade\AppData\Local\Temp\arduino-language-server3891064008\fullbuild\libraries.cache to C:\Users\Spade\AppData\Local\Temp\arduino-language-server3891064008\build\libraries.cache[0m
+15:14:49.616908 [96mINIT --- : [93mread-locked[0m[0m
+15:14:49.616908 [96mINIT --- : [93mread-unlocked[0m[0m
+15:14:49.634696 [96mINIT --- : Running build with: {
+  "instance": {
+    "id": 1
+  },
+  "fqbn": "arduino:renesas_uno:unor4wifi",
+  "sketch_path": "C:\\Users\\Spade\\Desktop\\Test-and-Tune-suites\\olimex_dual_emg_rms_only_stable\\olimex_dual_emg_smooth\\olimex_test",
+  "build_path": "C:\\Users\\Spade\\AppData\\Local\\Temp\\arduino-language-server3891064008\\build",
+  "verbose": true,
+  "create_compilation_database_only": true,
+  "skip_libraries_discovery": true
+}[0m
+15:14:53.958781 [96mINIT --- : Compile successful![0m
+15:14:54.107359 [96mINIT --- : Arduino Data Dir -> c:\Users\Spade\AppData\Local\Arduino15[0m
+15:14:54.109854 [96mINIT --- :     Starting clangd: c:\Program Files\Arduino IDE\resources\app\lib\backend\resources\clangd.exe -log=verbose --pch-storage=memory --compile-commands-dir=C:\Users\Spade\AppData\Local\Temp\arduino-language-server3891064008\build -j 1 -query-driver=C:\Users\Spade\AppData\Local\Arduino15\packages\**[0m
+15:14:54.130221 logging to c:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\inols-clangd.log
+15:14:54.130700 logging to c:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\inols-clangd-err.log
+15:14:54.131205 [91mIDE     LS --> Clangd REQU initialize 1[0m
+15:14:54.131957 OUT Elapsed: 752.2µs
+15:14:54.632517 IN Elapsed: 501.3079ms
+15:14:54.649634 [31mIDE     LS <-- Clangd RESP initialize 1[0m
+15:14:54.650140 [96mINIT --- : clangd successfully started: {"capabilities":{"textDocumentSync":{"openClose":true,"change":2,"save":{}},"completionProvider":{"triggerCharacters":[".","\u003c","\u003e",":","\"","/","*"],"allCommitCharacters":[" ","\t","(",")","[","]","{","}","\u003c","\u003e",":",";",",","+","-","/","*","%","^","\u0026","#","?",".","=","\"","'","|"]},"hoverProvider":{},"signatureHelpProvider":{"triggerCharacters":["(",")","{","}","\u003c","\u003e",","]},"declarationProvider":{},"definitionProvider":{},"typeDefinitionProvider":{},"implementationProvider":{},"referencesProvider":{},"documentHighlightProvider":{},"documentSymbolProvider":{},"codeActionProvider":{"codeActionKinds":["quickfix","refactor","info"]},"documentLinkProvider":{},"documentFormattingProvider":{},"documentRangeFormattingProvider":{},"documentOnTypeFormattingProvider":{"firstTriggerCharacter":"\n"},"renameProvider":{"prepareProvider":true},"executeCommandProvider":{"commands":["clangd.applyFix","clangd.applyTweak"]},"selectionRangeProvider":{},"callHierarchyProvider":{},"semanticTokensProvider":{"legend":{"tokenTypes":["variable","variable","parameter","function","method","function","property","variable","class","interface","enum","enumMember","type","type","unknown","namespace","typeParameter","concept","type","macro","comment"],"tokenModifiers":["declaration","deprecated","deduced","readonly","static","abstract","virtual","dependentName","defaultLibrary","usedAsMutableReference","functionScope","classScope","fileScope","globalScope"]},"range":false,"full":{"delta":true}},"workspaceSymbolProvider":{}},"serverInfo":{"name":"clangd","version":"clangd version 14.0.0 windows x86_64-pc-windows-msvc"}}[0m
+15:14:54.650140 [91mIDE     LS --> Clangd NOTIF initialized[0m
+15:14:54.650140 OUT Elapsed: 0s
+15:14:54.650140 [96mINIT --- : Done initializing workbench[0m
+15:14:54.650140 [92m                 textDocument/didOpen: [93mlocked (waiting clangd)[0m[0m
+15:14:54.650140 [92m                 textDocument/didOpen: URI: file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino -> file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp[0m
+15:14:54.663256 [92m                 textDocument/didOpen: Increasing .ino tracked files count to 1[0m
+15:14:54.663256 [91mIDE     LS --> Clangd NOTIF textDocument/didOpen[0m
+15:14:54.678885 OUT Elapsed: 15.6291ms
+15:14:54.678885 [92m                 textDocument/didOpen: [93mwrite-unlocked[0m[0m
+15:14:54.678885 IN Elapsed: 0s
+15:14:54.678885 [92mIDE --> LS REQU textDocument/codeAction 1[0m
+15:14:54.678885 [92m                textDocument/codeAction 1: [93mread-locked[0m[0m
+15:14:54.678885 [92m                textDocument/codeAction 1: --> codeAction(file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:0:0)[0m
+15:14:54.760436 IN Elapsed: 127.9178ms
+15:14:54.760436 [91mIDE     LS <-- Clangd NOTIF textDocument/publishDiagnostics[0m
+15:14:54.874566 [91m                            textDocument/publishDiagnostics: Ignored by configuration[0m
+15:14:54.882176 [92m                textDocument/codeAction 1: URI: file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino -> file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp[0m
+15:14:54.882684 IN Elapsed: 122.2474ms
+15:14:54.882684 [91mIDE     LS <-- Clangd NOTIF textDocument/publishDiagnostics[0m
+15:14:54.882684 IN Elapsed: 0s
+15:14:54.882684 [91mIDE     LS <-- Clangd REQU window/workDoneProgress/create 0[0m
+15:14:54.882684 [31mIDE     LS --> Clangd RESP window/workDoneProgress/create 0[0m
+15:14:54.882684 OUT Elapsed: 0s
+15:14:54.882684 IN Elapsed: 0s
+15:14:54.882684 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:14:54.882684 [91m                            $/progress: backgroundIndexProgress BEGIN indexing, 0.0%[0m
+15:14:54.882684 IN Elapsed: 0s
+15:14:54.882684 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:14:54.882684 [91m                            $/progress: backgroundIndexProgress REPORT, 0/1, 0.0%[0m
+15:14:54.919944 [92mIDE <-- LS REQU window/workDoneProgress/create 1[0m
+15:14:54.919944 OUT Elapsed: 0s
+15:14:54.919944 [91m                            textDocument/publishDiagnostics: Ignored by configuration[0m
+15:14:55.352211 IN Elapsed: 469.5227ms
+15:14:55.352211 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:14:55.352211 [91m                            $/progress: backgroundIndexProgress REPORT, 0/68, 0.0%[0m
+15:14:55.352211 IN Elapsed: 0s
+15:14:55.352211 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:14:55.352211 [91m                            $/progress: backgroundIndexProgress REPORT, 1/68, 1.0%[0m
+15:14:55.352211 IN Elapsed: 0s
+15:14:55.352211 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:14:55.352211 [91m                            $/progress: backgroundIndexProgress REPORT, 1/68, 1.0%[0m
+15:14:55.353193 [92m                textDocument/codeAction 1:     --> codeAction(file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:0:0)[0m
+15:14:55.353193 [91mIDE     LS --> Clangd REQU textDocument/codeAction 2[0m
+15:14:55.353699 OUT Elapsed: 0s
+15:14:59.256997 IN Elapsed: 3.9047509s
+15:14:59.256997 [91mIDE     LS <-- Clangd NOTIF textDocument/publishDiagnostics[0m
+15:14:59.257595 [91m                            textDocument/publishDiagnostics: Ignored by configuration[0m
+15:14:59.258642 IN Elapsed: 1.0468ms
+15:14:59.258642 [31mIDE     LS <-- Clangd RESP textDocument/codeAction 2[0m
+15:14:59.258642 [92m                textDocument/codeAction 1: [93mread-unlocked[0m[0m
+15:14:59.259161 [32mIDE <-- LS RESP textDocument/codeAction 1[0m
+15:14:59.259161 OUT Elapsed: 0s
+15:14:59.259161 IN Elapsed: 0s
+15:14:59.259161 [92mIDE --> LS REQU textDocument/documentSymbol 2[0m
+15:14:59.259161 [92m                textDocument/documentSymbol 2: [93mread-locked[0m[0m
+15:14:59.262760 [92m                textDocument/documentSymbol 2: URI: file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino -> file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp[0m
+15:14:59.262760 [91mIDE     LS --> Clangd REQU textDocument/documentSymbol 3[0m
+15:14:59.262760 OUT Elapsed: 0s
+15:14:59.266503 IN Elapsed: 7.8612ms
+15:14:59.267008 [31mIDE     LS <-- Clangd RESP textDocument/documentSymbol 3[0m
+15:14:59.267025 [92m                textDocument/documentSymbol 2: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (12 document symbols)[0m
+15:14:59.267025 [92m                textDocument/documentSymbol 2:   > convert SymbolKind:Variable 26:0-26:25[0m
+15:14:59.270555 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:26:0-26:25 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:24:0-24:25 (.ino)[0m
+15:14:59.273793 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:26:10-26:20 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:24:10-24:20 (.ino)[0m
+15:14:59.274302 [92m                textDocument/documentSymbol 2: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.274315 [92m                textDocument/documentSymbol 2:   > convert SymbolKind:Variable 27:0-27:25[0m
+15:14:59.276394 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:27:0-27:25 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:25:0-25:25 (.ino)[0m
+15:14:59.279051 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:27:10-27:20 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:25:10-25:20 (.ino)[0m
+15:14:59.279051 [92m                textDocument/documentSymbol 2: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.279051 [92m                textDocument/documentSymbol 2:   > convert SymbolKind:Variable 30:0-30:45[0m
+15:14:59.281139 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:30:0-30:45 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:28:0-28:45 (.ino)[0m
+15:14:59.286573 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:30:20-30:38 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:28:20-28:38 (.ino)[0m
+15:14:59.286573 [92m                textDocument/documentSymbol 2: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.287095 [92m                textDocument/documentSymbol 2:   > convert SymbolKind:Variable 33:0-33:23[0m
+15:14:59.288665 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:33:0-33:23 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:31:0-31:23 (.ino)[0m
+15:14:59.290760 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:33:10-33:18 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:31:10-31:18 (.ino)[0m
+15:14:59.290760 [92m                textDocument/documentSymbol 2: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.290760 [92m                textDocument/documentSymbol 2:   > convert SymbolKind:Variable 34:0-34:45[0m
+15:14:59.293341 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:34:0-34:45 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:32:0-32:45 (.ino)[0m
+15:14:59.294976 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:34:10-34:23 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:32:10-32:23 (.ino)[0m
+15:14:59.294976 [92m                textDocument/documentSymbol 2: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.294976 [92m                textDocument/documentSymbol 2:   > convert SymbolKind:Variable 37:0-37:38[0m
+15:14:59.297102 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:37:0-37:38 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:35:0-35:38 (.ino)[0m
+15:14:59.299241 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:37:20-37:29 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:35:20-35:29 (.ino)[0m
+15:14:59.299241 [92m                textDocument/documentSymbol 2: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.299241 [92m                textDocument/documentSymbol 2:   > convert SymbolKind:Variable 40:0-40:30[0m
+15:14:59.302113 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:40:0-40:30 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:38:0-38:30 (.ino)[0m
+15:14:59.304731 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:40:14-40:26 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:38:14-38:26 (.ino)[0m
+15:14:59.304731 [92m                textDocument/documentSymbol 2: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.304731 [92m                textDocument/documentSymbol 2:   > convert SymbolKind:Variable 41:0-41:29[0m
+15:14:59.306829 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:41:0-41:29 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:39:0-39:29 (.ino)[0m
+15:14:59.308405 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:41:14-41:25 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:39:14-39:25 (.ino)[0m
+15:14:59.308405 [92m                textDocument/documentSymbol 2: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.308405 [92m                textDocument/documentSymbol 2:   > convert SymbolKind:Function 44:0-44:12[0m
+15:14:59.310543 [92m                textDocument/documentSymbol 2: Range is in PREPROCESSED section of the sketch[0m
+15:14:59.310543 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:44:0-44:12 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:41:0-41:12 (.ino)[0m
+15:14:59.310543 [92m                textDocument/documentSymbol 2:     symbol is in the preprocessed section of the sketch.ino.cpp, skipping[0m
+15:14:59.310543 [92m                textDocument/documentSymbol 2:   > convert SymbolKind:Function 46:0-46:11[0m
+15:14:59.312075 [92m                textDocument/documentSymbol 2: Range is in PREPROCESSED section of the sketch[0m
+15:14:59.312075 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:46:0-46:11 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:70:0-70:11 (.ino)[0m
+15:14:59.312075 [92m                textDocument/documentSymbol 2:     symbol is in the preprocessed section of the sketch.ino.cpp, skipping[0m
+15:14:59.312075 [92m                textDocument/documentSymbol 2:   > convert SymbolKind:Function 48:0-75:1[0m
+15:14:59.312075 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:48:0-75:1 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:41:0-68:1 (.ino)[0m
+15:14:59.318115 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:48:5-48:10 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:41:5-41:10 (.ino)[0m
+15:14:59.318115 [92m                textDocument/documentSymbol 2: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.318115 [92m                textDocument/documentSymbol 2:   > convert SymbolKind:Function 77:0-96:1[0m
+15:14:59.321138 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:77:0-96:1 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:70:0-89:1 (.ino)[0m
+15:14:59.323650 [92m                textDocument/documentSymbol 2: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:77:5-77:9 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:70:5-70:9 (.ino)[0m
+15:14:59.323650 [92m                textDocument/documentSymbol 2: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.323650 [92m                textDocument/documentSymbol 2: [93mread-unlocked[0m[0m
+15:14:59.323650 [32mIDE <-- LS RESP textDocument/documentSymbol 2[0m
+15:14:59.323650 OUT Elapsed: 0s
+15:14:59.323650 IN Elapsed: 0s
+15:14:59.323650 IN Elapsed: 0s
+15:14:59.323650 [92mIDE --> LS REQU textDocument/codeAction 3[0m
+15:14:59.323650 [92m                textDocument/codeAction 3: [93mread-locked[0m[0m
+15:14:59.323650 [92m                textDocument/codeAction 3: --> codeAction(file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:0:0)[0m
+15:14:59.323650 [92m                textDocument/codeAction 3: URI: file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino -> file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp[0m
+15:14:59.334977 [92m                textDocument/codeAction 3:     --> codeAction(file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:0:0)[0m
+15:14:59.334977 [91mIDE     LS --> Clangd REQU textDocument/codeAction 4[0m
+15:14:59.334977 OUT Elapsed: 0s
+15:14:59.334977 IN Elapsed: 68.4729ms
+15:14:59.334977 [31mIDE     LS <-- Clangd RESP textDocument/codeAction 4[0m
+15:14:59.334977 [92m                textDocument/codeAction 3: [93mread-unlocked[0m[0m
+15:14:59.334977 [32mIDE <-- LS RESP textDocument/codeAction 3[0m
+15:14:59.334977 OUT Elapsed: 0s
+15:14:59.334977 IN Elapsed: 0s
+15:14:59.334977 IN Elapsed: 0s
+15:14:59.334977 [92mIDE --> LS REQU textDocument/documentSymbol 4[0m
+15:14:59.334977 [92m                textDocument/documentSymbol 4: [93mread-locked[0m[0m
+15:14:59.340497 [92m                textDocument/documentSymbol 4: URI: file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino -> file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp[0m
+15:14:59.340497 [91mIDE     LS --> Clangd REQU textDocument/documentSymbol 5[0m
+15:14:59.340497 OUT Elapsed: 0s
+15:14:59.340497 IN Elapsed: 5.5203ms
+15:14:59.340497 [31mIDE     LS <-- Clangd RESP textDocument/documentSymbol 5[0m
+15:14:59.340497 [92m                textDocument/documentSymbol 4: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (12 document symbols)[0m
+15:14:59.340497 [92m                textDocument/documentSymbol 4:   > convert SymbolKind:Variable 26:0-26:25[0m
+15:14:59.345583 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:26:0-26:25 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:24:0-24:25 (.ino)[0m
+15:14:59.347154 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:26:10-26:20 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:24:10-24:20 (.ino)[0m
+15:14:59.347154 [92m                textDocument/documentSymbol 4: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.347154 [92m                textDocument/documentSymbol 4:   > convert SymbolKind:Variable 27:0-27:25[0m
+15:14:59.349358 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:27:0-27:25 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:25:0-25:25 (.ino)[0m
+15:14:59.352943 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:27:10-27:20 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:25:10-25:20 (.ino)[0m
+15:14:59.352943 [92m                textDocument/documentSymbol 4: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.352943 [92m                textDocument/documentSymbol 4:   > convert SymbolKind:Variable 30:0-30:45[0m
+15:14:59.355090 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:30:0-30:45 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:28:0-28:45 (.ino)[0m
+15:14:59.357162 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:30:20-30:38 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:28:20-28:38 (.ino)[0m
+15:14:59.357162 [92m                textDocument/documentSymbol 4: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.357162 [92m                textDocument/documentSymbol 4:   > convert SymbolKind:Variable 33:0-33:23[0m
+15:14:59.359241 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:33:0-33:23 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:31:0-31:23 (.ino)[0m
+15:14:59.361865 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:33:10-33:18 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:31:10-31:18 (.ino)[0m
+15:14:59.361865 [92m                textDocument/documentSymbol 4: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.361865 [92m                textDocument/documentSymbol 4:   > convert SymbolKind:Variable 34:0-34:45[0m
+15:14:59.364150 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:34:0-34:45 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:32:0-32:45 (.ino)[0m
+15:14:59.366472 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:34:10-34:23 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:32:10-32:23 (.ino)[0m
+15:14:59.366472 [92m                textDocument/documentSymbol 4: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.366472 [92m                textDocument/documentSymbol 4:   > convert SymbolKind:Variable 37:0-37:38[0m
+15:14:59.369290 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:37:0-37:38 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:35:0-35:38 (.ino)[0m
+15:14:59.372049 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:37:20-37:29 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:35:20-35:29 (.ino)[0m
+15:14:59.372049 [92m                textDocument/documentSymbol 4: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.372049 [92m                textDocument/documentSymbol 4:   > convert SymbolKind:Variable 40:0-40:30[0m
+15:14:59.374145 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:40:0-40:30 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:38:0-38:30 (.ino)[0m
+15:14:59.375748 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:40:14-40:26 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:38:14-38:26 (.ino)[0m
+15:14:59.375748 [92m                textDocument/documentSymbol 4: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.375748 [92m                textDocument/documentSymbol 4:   > convert SymbolKind:Variable 41:0-41:29[0m
+15:14:59.377845 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:41:0-41:29 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:39:0-39:29 (.ino)[0m
+15:14:59.379507 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:41:14-41:25 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:39:14-39:25 (.ino)[0m
+15:14:59.379507 [92m                textDocument/documentSymbol 4: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.379507 [92m                textDocument/documentSymbol 4:   > convert SymbolKind:Function 44:0-44:12[0m
+15:14:59.381086 [92m                textDocument/documentSymbol 4: Range is in PREPROCESSED section of the sketch[0m
+15:14:59.381086 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:44:0-44:12 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:41:0-41:12 (.ino)[0m
+15:14:59.381590 [92m                textDocument/documentSymbol 4:     symbol is in the preprocessed section of the sketch.ino.cpp, skipping[0m
+15:14:59.381627 [92m                textDocument/documentSymbol 4:   > convert SymbolKind:Function 46:0-46:11[0m
+15:14:59.384603 [92m                textDocument/documentSymbol 4: Range is in PREPROCESSED section of the sketch[0m
+15:14:59.384603 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:46:0-46:11 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:70:0-70:11 (.ino)[0m
+15:14:59.384603 [92m                textDocument/documentSymbol 4:     symbol is in the preprocessed section of the sketch.ino.cpp, skipping[0m
+15:14:59.384603 [92m                textDocument/documentSymbol 4:   > convert SymbolKind:Function 48:0-75:1[0m
+15:14:59.387765 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:48:0-75:1 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:41:0-68:1 (.ino)[0m
+15:14:59.390612 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:48:5-48:10 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:41:5-41:10 (.ino)[0m
+15:14:59.390612 [92m                textDocument/documentSymbol 4: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.390612 [92m                textDocument/documentSymbol 4:   > convert SymbolKind:Function 77:0-96:1[0m
+15:14:59.393234 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:77:0-96:1 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:70:0-89:1 (.ino)[0m
+15:14:59.395351 [92m                textDocument/documentSymbol 4: Range: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp:77:5-77:9 -> file:///c%3A/Users/Spade/Desktop/Test-and-Tune-suites/olimex_dual_emg_rms_only_stable/olimex_dual_emg_smooth/olimex_test/olimex_test.ino:70:5-70:9 (.ino)[0m
+15:14:59.395351 [92m                textDocument/documentSymbol 4: file:///c%3A/Users/Spade/AppData/Local/Temp/arduino-language-server3891064008/build/sketch/olimex_test.ino.cpp (0 document symbols)[0m
+15:14:59.395351 [92m                textDocument/documentSymbol 4: [93mread-unlocked[0m[0m
+15:14:59.395351 [32mIDE <-- LS RESP textDocument/documentSymbol 4[0m
+15:14:59.395351 OUT Elapsed: 0s
+15:14:59.395873 IN Elapsed: 522.6µs
+15:14:59.395873 IN Elapsed: 0s
+15:14:59.396396 [32mIDE --> LS RESP window/workDoneProgress/create 1[0m
+15:14:59.396928 [92mIDE --> LS NOTIF ino/didCompleteBuild[0m
+15:14:59.398416 [92m                 ino/didCompleteBuild: [93mwrite-locked[0m[0m
+15:14:59.403408 [92mIDE <-- LS NOTIF $/progress[0m
+15:14:59.403981 OUT Elapsed: 572.7µs
+15:14:59.403981 [92mIDE <-- LS NOTIF $/progress[0m
+15:14:59.403981 OUT Elapsed: 0s
+15:14:59.408259 [92m                 ino/didCompleteBuild: Updated 'libraries.cache'. Copied: C:\Users\Spade\AppData\Local\arduino\sketches\DEAC11F5EB968E8DF400F19213C25D70\libraries.cache to C:\Users\Spade\AppData\Local\Temp\arduino-language-server3891064008\build\libraries.cache[0m
+15:14:59.408775 [92m                 ino/didCompleteBuild: [93mwrite-unlocked[0m[0m
+15:15:00.416564 [95mSKETCH REBUILD: : Sketch rebuild started[0m
+15:15:00.416564 [92mIDE <-- LS REQU window/workDoneProgress/create 2[0m
+15:15:00.417069 OUT Elapsed: 505.1µs
+15:15:00.417463 [95mSKETCH REBUILD: : [93mread-locked[0m[0m
+15:15:00.417463 [95mSKETCH REBUILD: : [93mread-unlocked[0m[0m
+15:15:00.417993 IN Elapsed: 1.0092094s
+15:15:00.417993 [32mIDE --> LS RESP window/workDoneProgress/create 2[0m
+15:15:00.417993 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:00.417993 OUT Elapsed: 0s
+15:15:00.431071 [95mSKETCH REBUILD: : Running build with: {
+  "instance": {
+    "id": 1
+  },
+  "fqbn": "arduino:renesas_uno:unor4wifi",
+  "sketch_path": "C:\\Users\\Spade\\Desktop\\Test-and-Tune-suites\\olimex_dual_emg_rms_only_stable\\olimex_dual_emg_smooth\\olimex_test",
+  "build_path": "C:\\Users\\Spade\\AppData\\Local\\Temp\\arduino-language-server3891064008\\build",
+  "verbose": true,
+  "create_compilation_database_only": true,
+  "source_override": {
+    "olimex_test.ino": "/*\n  Arduino UNO R4 + 2x Olimex EKG/EMG boards\n  Lightweight dual raw EMG acquisition\n\n  Purpose:\n  - Read raw analog EMG from two Olimex EMG analog outputs\n  - Board 1 OUT -\u003e Arduino A0\n  - Board 2 OUT -\u003e Arduino A1\n  - Send timestamped raw ADC samples to Python\n  - No filtering, no baseline correction, no RMS, no envelope on Arduino\n\n  Serial output:\n  sample_index,time_us,emg_a0_adc,emg_a1_adc\n\n  Python handles:\n  - baseline estimation per channel\n  - centering per channel\n  - rectification per channel\n  - RMS per channel\n  - envelope per channel\n  - thresholding per channel\n  - activation detection per channel\n*/\n\nconst int EMG_A0_PIN = A0;\nconst int EMG_A1_PIN = A1;\n\n// Sampling\nconst unsigned long SAMPLE_INTERVAL_US = 2000;   // 500 Hz\n\n// ADC\nconst int ADC_BITS = 14;                         // UNO R4 scale: 0-16383\nconst int ADC_MAX_VALUE = (1 \u003c\u003c ADC_BITS) - 1;\n\n// Serial\nconst unsigned long BAUD_RATE = 460800;\n\n// State\nunsigned long lastSampleUs = 0;\nunsigned long sampleIndex = 0;\n\nvoid setup() {\n  Serial.begin(BAUD_RATE);\n  while (!Serial) {\n    ;\n  }\n\n  analogReadResolution(ADC_BITS);\n\n  // Olimex calibration-related digital pins are not used here.\n  // Keep them high-impedance so they do not inject calibration signals.\n  pinMode(4, INPUT);\n  pinMode(9, INPUT);\n\n  delay(500);\n\n  Serial.print(\"# Arduino UNO R4 dual raw Olimex EMG acquisition | \");\n  Serial.print(\"EMG_A0_PIN=A0 | EMG_A1_PIN=A1 | \");\n  Serial.print(\"ADC_BITS=\");\n  Serial.print(ADC_BITS);\n  Serial.print(\" | ADC_MAX=\");\n  Serial.print(ADC_MAX_VALUE);\n  Serial.print(\" | fs=500Hz\");\n  Serial.println();\n\n  Serial.println(\"sample_index,time_us,emg_a0_adc,emg_a1_adc\");\n\n  lastSampleUs = micros();\n}\n\nvoid loop() {\n  unsigned long nowUs = micros();\n\n  if ((unsigned long)(nowUs - lastSampleUs) \u003e= SAMPLE_INTERVAL_US) {\n    lastSampleUs += SAMPLE_INTERVAL_US;\n\n    int emgA0Adc = analogRead(EMG_A0_PIN);\n    int emgA1Adc = analogRead(EMG_A1_PIN);\n\n    Serial.print(sampleIndex);\n    Serial.print(\",\");\n    Serial.print(nowUs);\n    Serial.print(\",\");\n    Serial.print(emgA0Adc);\n    Serial.print(\",\");\n    Serial.println(emgA1Adc);\n\n    sampleIndex++;\n  }\n}\n"
+  },
+  "skip_libraries_discovery": true
+}[0m
+15:15:07.736928 [95mSKETCH REBUILD: : Compile successful![0m
+15:15:07.854441 [95mSKETCH REBUILD: : [93mwrite-locked[0m[0m
+15:15:07.862760   > Current sketchmapper content:
+15:15:07.862760   0: #include <Arduino.h>                                         | /not-ino:0                                         
+15:15:07.862760   1: #line 1 "C:\\Users\\Spade\\Desktop\\Test-and-Tune-suites\\ol | /not-ino:0                                         
+15:15:07.863270   2: /*                                                           | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:0                          
+15:15:07.863270   3:   Arduino UNO R4 + 2x Olimex EKG/EMG boards                  | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:1                          
+15:15:07.863270   4:   Lightweight dual raw EMG acquisition                       | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:2                          
+15:15:07.863270   5:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:3                          
+15:15:07.863270   6:   Purpose:                                                   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:4                          
+15:15:07.863270   7:   - Read raw analog EMG from two Olimex EMG analog outputs   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:5                          
+15:15:07.863270   8:   - Board 1 OUT -> Arduino A0                                | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:6                          
+15:15:07.863270   9:   - Board 2 OUT -> Arduino A1                                | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:7                          
+15:15:07.863270  10:   - Send timestamped raw ADC samples to Python               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:8                          
+15:15:07.863270  11:   - No filtering, no baseline correction, no RMS, no envelop | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:9                          
+15:15:07.863270  12:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:10                          
+15:15:07.863270  13:   Serial output:                                             | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:11                          
+15:15:07.863270  14:   sample_index,time_us,emg_a0_adc,emg_a1_adc                 | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:12                          
+15:15:07.863270  15:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:13                          
+15:15:07.863270  16:   Python handles:                                            | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:14                          
+15:15:07.863270  17:   - baseline estimation per channel                          | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:15                          
+15:15:07.863270  18:   - centering per channel                                    | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:16                          
+15:15:07.863270  19:   - rectification per channel                                | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:17                          
+15:15:07.863773  20:   - RMS per channel                                          | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:18                          
+15:15:07.863773  21:   - envelope per channel                                     | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:19                          
+15:15:07.863773  22:   - thresholding per channel                                 | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:20                          
+15:15:07.863773  23:   - activation detection per channel                         | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:21                          
+15:15:07.863773  24: */                                                           | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:22                          
+15:15:07.863773  25:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:23                          
+15:15:07.863773  26: const int EMG_A0_PIN = A0;                                   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:24                          
+15:15:07.863773  27: const int EMG_A1_PIN = A1;                                   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:25                          
+15:15:07.863773  28:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:26                          
+15:15:07.863773  29: // Sampling                                                  | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:27                          
+15:15:07.863773  30: const unsigned long SAMPLE_INTERVAL_US = 2000;   // 500 Hz   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:28                          
+15:15:07.863773  31:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:29                          
+15:15:07.863773  32: // ADC                                                       | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:30                          
+15:15:07.863773  33: const int ADC_BITS = 14;                         // UNO R4 s | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:31                          
+15:15:07.863773  34: const int ADC_MAX_VALUE = (1 << ADC_BITS) - 1;               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:32                          
+15:15:07.863773  35:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:33                          
+15:15:07.863773  36: // Serial                                                    | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:34                          
+15:15:07.863773  37: const unsigned long BAUD_RATE = 460800;                      | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:35                          
+15:15:07.863773  38:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:36                          
+15:15:07.863773  39: // State                                                     | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:37                          
+15:15:07.863773  40: unsigned long lastSampleUs = 0;                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:38                          
+15:15:07.863773  41: unsigned long sampleIndex = 0;                               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:39                          
+15:15:07.863773  42:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:40                          
+15:15:07.863773  43: #line 42 "C:\\Users\\Spade\\Desktop\\Test-and-Tune-suites\\o | /not-ino:0                                         
+15:15:07.863773  44: void setup();                                                | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:41 C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:41
+15:15:07.863773  45: #line 71 "C:\\Users\\Spade\\Desktop\\Test-and-Tune-suites\\o | /not-ino:0                                         
+15:15:07.863773  46: void loop();                                                 | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:70 C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:70
+15:15:07.863773  47: #line 42 "C:\\Users\\Spade\\Desktop\\Test-and-Tune-suites\\o | /not-ino:0                                         
+15:15:07.863773  48: void setup() {                                               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:41                          
+15:15:07.863773  49:   Serial.begin(BAUD_RATE);                                   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:42                          
+15:15:07.863773  50:   while (!Serial) {                                          | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:43                          
+15:15:07.863773  51:     ;                                                        | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:44                          
+15:15:07.863773  52:   }                                                          | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:45                          
+15:15:07.863773  53:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:46                          
+15:15:07.863773  54:   analogReadResolution(ADC_BITS);                            | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:47                          
+15:15:07.863773  55:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:48                          
+15:15:07.863773  56:   // Olimex calibration-related digital pins are not used he | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:49                          
+15:15:07.863773  57:   // Keep them high-impedance so they do not inject calibrat | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:50                          
+15:15:07.863773  58:   pinMode(4, INPUT);                                         | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:51                          
+15:15:07.863773  59:   pinMode(9, INPUT);                                         | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:52                          
+15:15:07.863773  60:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:53                          
+15:15:07.863773  61:   delay(500);                                                | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:54                          
+15:15:07.863773  62:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:55                          
+15:15:07.863773  63:   Serial.print("# Arduino UNO R4 dual raw Olimex EMG acquisi | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:56                          
+15:15:07.863773  64:   Serial.print("EMG_A0_PIN=A0 | EMG_A1_PIN=A1 | ");          | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:57                          
+15:15:07.863773  65:   Serial.print("ADC_BITS=");                                 | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:58                          
+15:15:07.863773  66:   Serial.print(ADC_BITS);                                    | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:59                          
+15:15:07.863773  67:   Serial.print(" | ADC_MAX=");                               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:60                          
+15:15:07.863773  68:   Serial.print(ADC_MAX_VALUE);                               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:61                          
+15:15:07.863773  69:   Serial.print(" | fs=500Hz");                               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:62                          
+15:15:07.863773  70:   Serial.println();                                          | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:63                          
+15:15:07.863773  71:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:64                          
+15:15:07.863773  72:   Serial.println("sample_index,time_us,emg_a0_adc,emg_a1_adc | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:65                          
+15:15:07.863773  73:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:66                          
+15:15:07.863773  74:   lastSampleUs = micros();                                   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:67                          
+15:15:07.863773  75: }                                                            | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:68                          
+15:15:07.863773  76:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:69                          
+15:15:07.863773  77: void loop() {                                                | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:70                          
+15:15:07.863773  78:   unsigned long nowUs = micros();                            | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:71                          
+15:15:07.863773  79:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:72                          
+15:15:07.863773  80:   if ((unsigned long)(nowUs - lastSampleUs) >= SAMPLE_INTERV | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:73                          
+15:15:07.863773  81:     lastSampleUs += SAMPLE_INTERVAL_US;                      | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:74                          
+15:15:07.863773  82:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:75                          
+15:15:07.863773  83:     int emgA0Adc = analogRead(EMG_A0_PIN);                   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:76                          
+15:15:07.863773  84:     int emgA1Adc = analogRead(EMG_A1_PIN);                   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:77                          
+15:15:07.863773  85:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:78                          
+15:15:07.863773  86:     Serial.print(sampleIndex);                               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:79                          
+15:15:07.863773  87:     Serial.print(",");                                       | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:80                          
+15:15:07.863773  88:     Serial.print(nowUs);                                     | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:81                          
+15:15:07.863773  89:     Serial.print(",");                                       | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:82                          
+15:15:07.863773  90:     Serial.print(emgA0Adc);                                  | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:83                          
+15:15:07.863773  91:     Serial.print(",");                                       | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:84                          
+15:15:07.863773  92:     Serial.println(emgA1Adc);                                | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:85                          
+15:15:07.863773  93:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:86                          
+15:15:07.863773  94:     sampleIndex++;                                           | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:87                          
+15:15:07.863773  95:   }                                                          | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:88                          
+15:15:07.863773  96: }                                                            | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:89                          
+15:15:07.863773  97:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:90                          
+15:15:07.863773  98:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:91                          
+15:15:07.863773 [95mSKETCH REBUILD: : Sending 'didSave' notification to Clangd[0m
+15:15:07.863773 [91mIDE     LS --> Clangd NOTIF textDocument/didSave[0m
+15:15:07.863773 OUT Elapsed: 0s
+15:15:07.863773 [95mSKETCH REBUILD: : Sending full-text 'didChange' notification to Clangd[0m
+15:15:07.882659 [91mIDE     LS --> Clangd NOTIF textDocument/didChange[0m
+15:15:07.882659 OUT Elapsed: 0s
+15:15:07.882659 [95mSKETCH REBUILD: : [93mwrite-unlocked[0m[0m
+15:15:07.883258 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:07.883258 OUT Elapsed: 0s
+15:15:07.986476 IN Elapsed: 8.6459011s
+15:15:07.986979 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:07.986979 [91m                            $/progress: backgroundIndexProgress REPORT, 1/69, 1.0%[0m
+15:15:07.987549 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:07.987549 OUT Elapsed: 0s
+15:15:08.020401 IN Elapsed: 33.4216ms
+15:15:08.020401 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:08.020401 [91m                            $/progress: backgroundIndexProgress REPORT, 2/69, 2.0%[0m
+15:15:08.022699 IN Elapsed: 0s
+15:15:08.022699 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:08.022699 [91m                            $/progress: backgroundIndexProgress REPORT, 2/69, 2.0%[0m
+15:15:08.023215 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:08.023215 OUT Elapsed: 0s
+15:15:09.253928 IN Elapsed: 1.231218s
+15:15:09.254440 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:09.254440 [91m                            $/progress: backgroundIndexProgress REPORT, 2/69, 2.0%[0m
+15:15:09.254440 IN Elapsed: 0s
+15:15:09.254440 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:09.254440 [91m                            $/progress: backgroundIndexProgress REPORT, 3/69, 4.0%[0m
+15:15:09.254440 IN Elapsed: 0s
+15:15:09.254440 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:09.254440 [91m                            $/progress: backgroundIndexProgress REPORT, 3/69, 4.0%[0m
+15:15:09.255204 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:09.255204 OUT Elapsed: 0s
+15:15:11.705893 IN Elapsed: 2.4514314s
+15:15:11.705893 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:11.705893 [91m                            $/progress: backgroundIndexProgress REPORT, 4/69, 5.0%[0m
+15:15:11.705893 IN Elapsed: 0s
+15:15:11.705893 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:11.705893 [91m                            $/progress: backgroundIndexProgress REPORT, 4/69, 5.0%[0m
+15:15:11.706397 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:11.706472 OUT Elapsed: 0s
+15:15:11.910742 IN Elapsed: 204.8465ms
+15:15:11.910742 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:11.910742 [91m                            $/progress: backgroundIndexProgress REPORT, 5/69, 7.0%[0m
+15:15:11.910742 IN Elapsed: 0s
+15:15:11.910742 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:11.910742 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:11.911247 [91m                            $/progress: backgroundIndexProgress REPORT, 5/69, 7.0%[0m
+15:15:11.911308 OUT Elapsed: 60.5µs
+15:15:11.911308 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:11.911308 OUT Elapsed: 0s
+15:15:12.187000 IN Elapsed: 275.6895ms
+15:15:12.187000 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:12.187000 [91m                            $/progress: backgroundIndexProgress REPORT, 6/69, 8.0%[0m
+15:15:12.187000 IN Elapsed: 0s
+15:15:12.187000 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:12.187000 [91m                            $/progress: backgroundIndexProgress REPORT, 6/69, 8.0%[0m
+15:15:12.187506 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:12.187515 OUT Elapsed: 0s
+15:15:12.252926 IN Elapsed: 65.9258ms
+15:15:12.252926 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:12.252926 [91m                            $/progress: backgroundIndexProgress REPORT, 7/69, 10.0%[0m
+15:15:12.252926 IN Elapsed: 0s
+15:15:12.252926 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:12.252926 [91m                            $/progress: backgroundIndexProgress REPORT, 7/69, 10.0%[0m
+15:15:12.260006 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:12.260521 OUT Elapsed: 514.4µs
+15:15:12.516813 IN Elapsed: 263.8842ms
+15:15:12.516813 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:12.516813 [91m                            $/progress: backgroundIndexProgress REPORT, 8/69, 11.0%[0m
+15:15:12.516813 IN Elapsed: 0s
+15:15:12.516813 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:12.516813 [91m                            $/progress: backgroundIndexProgress REPORT, 8/69, 11.0%[0m
+15:15:12.517319 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:12.517319 OUT Elapsed: 0s
+15:15:12.927566 IN Elapsed: 410.7499ms
+15:15:12.927566 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:12.927566 [91m                            $/progress: backgroundIndexProgress REPORT, 9/69, 13.0%[0m
+15:15:12.927566 IN Elapsed: 0s
+15:15:12.927566 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:12.928149 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:12.928149 OUT Elapsed: 0s
+15:15:12.928149 [91m                            $/progress: backgroundIndexProgress REPORT, 9/69, 13.0%[0m
+15:15:12.928149 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:12.928149 OUT Elapsed: 0s
+15:15:13.627127 IN Elapsed: 13.2090151s
+15:15:13.627127 [92mIDE --> LS NOTIF ino/didCompleteBuild[0m
+15:15:13.627127 [92m                 ino/didCompleteBuild: [93mwrite-locked[0m[0m
+15:15:13.659655 [92m                 ino/didCompleteBuild: Updated 'libraries.cache'. Copied: C:\Users\Spade\AppData\Local\arduino\sketches\DEAC11F5EB968E8DF400F19213C25D70\libraries.cache to C:\Users\Spade\AppData\Local\Temp\arduino-language-server3891064008\build\libraries.cache[0m
+15:15:13.659655 [92m                 ino/didCompleteBuild: [93mwrite-unlocked[0m[0m
+15:15:14.660359 IN Elapsed: 1.7321938s
+15:15:14.660359 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:14.660862 [91m                            $/progress: backgroundIndexProgress REPORT, 10/69, 14.0%[0m
+15:15:14.660901 IN Elapsed: 0s
+15:15:14.660901 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:14.660901 [91m                            $/progress: backgroundIndexProgress REPORT, 10/69, 14.0%[0m
+15:15:14.660901 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:14.660901 OUT Elapsed: 0s
+15:15:14.661429 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:14.661429 OUT Elapsed: 0s
+15:15:14.673682 [95mSKETCH REBUILD: : Sketch rebuild started[0m
+15:15:14.673853 [95mSKETCH REBUILD: : [93mread-locked[0m[0m
+15:15:14.673853 [95mSKETCH REBUILD: : [93mread-unlocked[0m[0m
+15:15:14.673853 [92mIDE <-- LS REQU window/workDoneProgress/create 3[0m
+15:15:14.673853 OUT Elapsed: 0s
+15:15:14.674376 IN Elapsed: 1.014712s
+15:15:14.675766 [32mIDE --> LS RESP window/workDoneProgress/create 3[0m
+15:15:14.675766 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:14.676570 OUT Elapsed: 804.6µs
+15:15:14.704957 [95mSKETCH REBUILD: : Running build with: {
+  "instance": {
+    "id": 1
+  },
+  "fqbn": "arduino:renesas_uno:unor4wifi",
+  "sketch_path": "C:\\Users\\Spade\\Desktop\\Test-and-Tune-suites\\olimex_dual_emg_rms_only_stable\\olimex_dual_emg_smooth\\olimex_test",
+  "build_path": "C:\\Users\\Spade\\AppData\\Local\\Temp\\arduino-language-server3891064008\\build",
+  "verbose": true,
+  "create_compilation_database_only": true,
+  "source_override": {
+    "olimex_test.ino": "/*\n  Arduino UNO R4 + 2x Olimex EKG/EMG boards\n  Lightweight dual raw EMG acquisition\n\n  Purpose:\n  - Read raw analog EMG from two Olimex EMG analog outputs\n  - Board 1 OUT -\u003e Arduino A0\n  - Board 2 OUT -\u003e Arduino A1\n  - Send timestamped raw ADC samples to Python\n  - No filtering, no baseline correction, no RMS, no envelope on Arduino\n\n  Serial output:\n  sample_index,time_us,emg_a0_adc,emg_a1_adc\n\n  Python handles:\n  - baseline estimation per channel\n  - centering per channel\n  - rectification per channel\n  - RMS per channel\n  - envelope per channel\n  - thresholding per channel\n  - activation detection per channel\n*/\n\nconst int EMG_A0_PIN = A0;\nconst int EMG_A1_PIN = A1;\n\n// Sampling\nconst unsigned long SAMPLE_INTERVAL_US = 2000;   // 500 Hz\n\n// ADC\nconst int ADC_BITS = 14;                         // UNO R4 scale: 0-16383\nconst int ADC_MAX_VALUE = (1 \u003c\u003c ADC_BITS) - 1;\n\n// Serial\nconst unsigned long BAUD_RATE = 460800;\n\n// State\nunsigned long lastSampleUs = 0;\nunsigned long sampleIndex = 0;\n\nvoid setup() {\n  Serial.begin(BAUD_RATE);\n  while (!Serial) {\n    ;\n  }\n\n  analogReadResolution(ADC_BITS);\n\n  // Olimex calibration-related digital pins are not used here.\n  // Keep them high-impedance so they do not inject calibration signals.\n  pinMode(4, INPUT);\n  pinMode(9, INPUT);\n\n  delay(500);\n\n  Serial.print(\"# Arduino UNO R4 dual raw Olimex EMG acquisition | \");\n  Serial.print(\"EMG_A0_PIN=A0 | EMG_A1_PIN=A1 | \");\n  Serial.print(\"ADC_BITS=\");\n  Serial.print(ADC_BITS);\n  Serial.print(\" | ADC_MAX=\");\n  Serial.print(ADC_MAX_VALUE);\n  Serial.print(\" | fs=500Hz\");\n  Serial.println();\n\n  Serial.println(\"sample_index,time_us,emg_a0_adc,emg_a1_adc\");\n\n  lastSampleUs = micros();\n}\n\nvoid loop() {\n  unsigned long nowUs = micros();\n\n  if ((unsigned long)(nowUs - lastSampleUs) \u003e= SAMPLE_INTERVAL_US) {\n    lastSampleUs += SAMPLE_INTERVAL_US;\n\n    int emgA0Adc = analogRead(EMG_A0_PIN);\n    int emgA1Adc = analogRead(EMG_A1_PIN);\n\n    Serial.print(sampleIndex);\n    Serial.print(\",\");\n    Serial.print(nowUs);\n    Serial.print(\",\");\n    Serial.print(emgA0Adc);\n    Serial.print(\",\");\n    Serial.println(emgA1Adc);\n\n    sampleIndex++;\n  }\n}\n"
+  },
+  "skip_libraries_discovery": true
+}[0m
+15:15:14.743426 IN Elapsed: 82.5243ms
+15:15:14.743937 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:14.743937 [91m                            $/progress: backgroundIndexProgress REPORT, 11/69, 15.0%[0m
+15:15:14.743937 IN Elapsed: 0s
+15:15:14.743937 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:14.743937 [91m                            $/progress: backgroundIndexProgress REPORT, 11/69, 15.0%[0m
+15:15:14.744483 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:14.744483 OUT Elapsed: 0s
+15:15:16.146243 IN Elapsed: 1.4022939s
+15:15:16.146243 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:16.146243 [91m                            $/progress: backgroundIndexProgress REPORT, 12/69, 17.0%[0m
+15:15:16.146243 IN Elapsed: 0s
+15:15:16.146243 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:16.146243 [91m                            $/progress: backgroundIndexProgress REPORT, 12/69, 17.0%[0m
+15:15:16.146778 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:16.146778 OUT Elapsed: 0s
+15:15:18.580542 IN Elapsed: 2.4342772s
+15:15:18.580542 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:18.581058 [91m                            $/progress: backgroundIndexProgress REPORT, 13/69, 18.0%[0m
+15:15:18.581082 IN Elapsed: 0s
+15:15:18.581082 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:18.581082 [91m                            $/progress: backgroundIndexProgress REPORT, 13/69, 18.0%[0m
+15:15:18.581082 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:18.581082 OUT Elapsed: 0s
+15:15:18.847192 IN Elapsed: 266.1076ms
+15:15:18.847192 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:18.847192 [91m                            $/progress: backgroundIndexProgress REPORT, 14/69, 20.0%[0m
+15:15:18.847192 IN Elapsed: 0s
+15:15:18.847192 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:18.847192 [91m                            $/progress: backgroundIndexProgress REPORT, 14/69, 20.0%[0m
+15:15:18.847192 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:18.847728 OUT Elapsed: 32.1µs
+15:15:18.848330 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:18.848330 OUT Elapsed: 0s
+15:15:20.469043 [95mSKETCH REBUILD: : Compile successful![0m
+15:15:20.581032 [95mSKETCH REBUILD: : [93mwrite-locked[0m[0m
+15:15:20.588352   > Current sketchmapper content:
+15:15:20.588352   0: #include <Arduino.h>                                         | /not-ino:0                                         
+15:15:20.588352   1: #line 1 "C:\\Users\\Spade\\Desktop\\Test-and-Tune-suites\\ol | /not-ino:0                                         
+15:15:20.588352   2: /*                                                           | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:0                          
+15:15:20.588352   3:   Arduino UNO R4 + 2x Olimex EKG/EMG boards                  | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:1                          
+15:15:20.588352   4:   Lightweight dual raw EMG acquisition                       | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:2                          
+15:15:20.588352   5:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:3                          
+15:15:20.588352   6:   Purpose:                                                   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:4                          
+15:15:20.588352   7:   - Read raw analog EMG from two Olimex EMG analog outputs   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:5                          
+15:15:20.588352   8:   - Board 1 OUT -> Arduino A0                                | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:6                          
+15:15:20.588352   9:   - Board 2 OUT -> Arduino A1                                | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:7                          
+15:15:20.588352  10:   - Send timestamped raw ADC samples to Python               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:8                          
+15:15:20.588352  11:   - No filtering, no baseline correction, no RMS, no envelop | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:9                          
+15:15:20.588352  12:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:10                          
+15:15:20.588352  13:   Serial output:                                             | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:11                          
+15:15:20.588352  14:   sample_index,time_us,emg_a0_adc,emg_a1_adc                 | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:12                          
+15:15:20.588352  15:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:13                          
+15:15:20.588352  16:   Python handles:                                            | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:14                          
+15:15:20.588352  17:   - baseline estimation per channel                          | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:15                          
+15:15:20.588352  18:   - centering per channel                                    | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:16                          
+15:15:20.588352  19:   - rectification per channel                                | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:17                          
+15:15:20.588352  20:   - RMS per channel                                          | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:18                          
+15:15:20.588352  21:   - envelope per channel                                     | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:19                          
+15:15:20.588352  22:   - thresholding per channel                                 | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:20                          
+15:15:20.588352  23:   - activation detection per channel                         | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:21                          
+15:15:20.588352  24: */                                                           | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:22                          
+15:15:20.588352  25:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:23                          
+15:15:20.588352  26: const int EMG_A0_PIN = A0;                                   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:24                          
+15:15:20.588352  27: const int EMG_A1_PIN = A1;                                   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:25                          
+15:15:20.588352  28:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:26                          
+15:15:20.588352  29: // Sampling                                                  | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:27                          
+15:15:20.588352  30: const unsigned long SAMPLE_INTERVAL_US = 2000;   // 500 Hz   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:28                          
+15:15:20.588352  31:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:29                          
+15:15:20.588352  32: // ADC                                                       | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:30                          
+15:15:20.588352  33: const int ADC_BITS = 14;                         // UNO R4 s | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:31                          
+15:15:20.588352  34: const int ADC_MAX_VALUE = (1 << ADC_BITS) - 1;               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:32                          
+15:15:20.588352  35:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:33                          
+15:15:20.588352  36: // Serial                                                    | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:34                          
+15:15:20.588352  37: const unsigned long BAUD_RATE = 460800;                      | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:35                          
+15:15:20.588352  38:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:36                          
+15:15:20.588352  39: // State                                                     | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:37                          
+15:15:20.588352  40: unsigned long lastSampleUs = 0;                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:38                          
+15:15:20.588352  41: unsigned long sampleIndex = 0;                               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:39                          
+15:15:20.588352  42:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:40                          
+15:15:20.588352  43: #line 42 "C:\\Users\\Spade\\Desktop\\Test-and-Tune-suites\\o | /not-ino:0                                         
+15:15:20.588352  44: void setup();                                                | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:41 C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:41
+15:15:20.588352  45: #line 71 "C:\\Users\\Spade\\Desktop\\Test-and-Tune-suites\\o | /not-ino:0                                         
+15:15:20.588352  46: void loop();                                                 | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:70 C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:70
+15:15:20.588352  47: #line 42 "C:\\Users\\Spade\\Desktop\\Test-and-Tune-suites\\o | /not-ino:0                                         
+15:15:20.588352  48: void setup() {                                               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:41                          
+15:15:20.588352  49:   Serial.begin(BAUD_RATE);                                   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:42                          
+15:15:20.588352  50:   while (!Serial) {                                          | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:43                          
+15:15:20.588352  51:     ;                                                        | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:44                          
+15:15:20.588352  52:   }                                                          | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:45                          
+15:15:20.588352  53:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:46                          
+15:15:20.588352  54:   analogReadResolution(ADC_BITS);                            | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:47                          
+15:15:20.588352  55:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:48                          
+15:15:20.588352  56:   // Olimex calibration-related digital pins are not used he | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:49                          
+15:15:20.588352  57:   // Keep them high-impedance so they do not inject calibrat | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:50                          
+15:15:20.588352  58:   pinMode(4, INPUT);                                         | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:51                          
+15:15:20.588352  59:   pinMode(9, INPUT);                                         | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:52                          
+15:15:20.588352  60:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:53                          
+15:15:20.588352  61:   delay(500);                                                | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:54                          
+15:15:20.588352  62:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:55                          
+15:15:20.588352  63:   Serial.print("# Arduino UNO R4 dual raw Olimex EMG acquisi | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:56                          
+15:15:20.588352  64:   Serial.print("EMG_A0_PIN=A0 | EMG_A1_PIN=A1 | ");          | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:57                          
+15:15:20.588352  65:   Serial.print("ADC_BITS=");                                 | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:58                          
+15:15:20.588352  66:   Serial.print(ADC_BITS);                                    | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:59                          
+15:15:20.588352  67:   Serial.print(" | ADC_MAX=");                               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:60                          
+15:15:20.588352  68:   Serial.print(ADC_MAX_VALUE);                               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:61                          
+15:15:20.588352  69:   Serial.print(" | fs=500Hz");                               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:62                          
+15:15:20.588352  70:   Serial.println();                                          | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:63                          
+15:15:20.588352  71:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:64                          
+15:15:20.588352  72:   Serial.println("sample_index,time_us,emg_a0_adc,emg_a1_adc | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:65                          
+15:15:20.588352  73:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:66                          
+15:15:20.588352  74:   lastSampleUs = micros();                                   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:67                          
+15:15:20.588352  75: }                                                            | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:68                          
+15:15:20.588352  76:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:69                          
+15:15:20.588352  77: void loop() {                                                | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:70                          
+15:15:20.588352  78:   unsigned long nowUs = micros();                            | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:71                          
+15:15:20.588352  79:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:72                          
+15:15:20.588352  80:   if ((unsigned long)(nowUs - lastSampleUs) >= SAMPLE_INTERV | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:73                          
+15:15:20.588352  81:     lastSampleUs += SAMPLE_INTERVAL_US;                      | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:74                          
+15:15:20.588352  82:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:75                          
+15:15:20.588352  83:     int emgA0Adc = analogRead(EMG_A0_PIN);                   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:76                          
+15:15:20.588352  84:     int emgA1Adc = analogRead(EMG_A1_PIN);                   | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:77                          
+15:15:20.588352  85:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:78                          
+15:15:20.588352  86:     Serial.print(sampleIndex);                               | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:79                          
+15:15:20.588352  87:     Serial.print(",");                                       | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:80                          
+15:15:20.588352  88:     Serial.print(nowUs);                                     | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:81                          
+15:15:20.588352  89:     Serial.print(",");                                       | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:82                          
+15:15:20.588352  90:     Serial.print(emgA0Adc);                                  | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:83                          
+15:15:20.588352  91:     Serial.print(",");                                       | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:84                          
+15:15:20.588352  92:     Serial.println(emgA1Adc);                                | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:85                          
+15:15:20.588352  93:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:86                          
+15:15:20.588352  94:     sampleIndex++;                                           | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:87                          
+15:15:20.588352  95:   }                                                          | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:88                          
+15:15:20.588352  96: }                                                            | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:89                          
+15:15:20.588352  97:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:90                          
+15:15:20.588352  98:                                                              | C:\Users\Spade\Desktop\Test-and-Tune-suites\olimex_dual_emg_rms_only_stable\olimex_dual_emg_smooth\olimex_test\olimex_test.ino:91                          
+15:15:20.588352 [95mSKETCH REBUILD: : Sending 'didSave' notification to Clangd[0m
+15:15:20.588352 [91mIDE     LS --> Clangd NOTIF textDocument/didSave[0m
+15:15:20.588352 OUT Elapsed: 0s
+15:15:20.588352 [95mSKETCH REBUILD: : Sending full-text 'didChange' notification to Clangd[0m
+15:15:20.588352 [91mIDE     LS --> Clangd NOTIF textDocument/didChange[0m
+15:15:20.588352 OUT Elapsed: 0s
+15:15:20.588352 [95mSKETCH REBUILD: : [93mwrite-unlocked[0m[0m
+15:15:20.588352 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:20.588352 OUT Elapsed: 0s
+15:15:20.686857 IN Elapsed: 1.8385111s
+15:15:20.686857 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:20.686857 [91m                            $/progress: backgroundIndexProgress REPORT, 14/70, 20.0%[0m
+15:15:20.686857 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:20.687372 OUT Elapsed: 0s
+15:15:21.114484 IN Elapsed: 427.6225ms
+15:15:21.114484 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:21.114484 [91m                            $/progress: backgroundIndexProgress REPORT, 15/70, 21.0%[0m
+15:15:21.114484 IN Elapsed: 0s
+15:15:21.114484 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:21.114484 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:21.114484 OUT Elapsed: 0s
+15:15:21.114998 [91m                            $/progress: backgroundIndexProgress REPORT, 15/70, 21.0%[0m
+15:15:21.115031 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:21.115031 OUT Elapsed: 0s
+15:15:22.244889 IN Elapsed: 1.1298476s
+15:15:22.244889 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:22.244889 [91m                            $/progress: backgroundIndexProgress REPORT, 15/70, 21.0%[0m
+15:15:22.244889 IN Elapsed: 0s
+15:15:22.244889 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:22.245395 [91m                            $/progress: backgroundIndexProgress REPORT, 16/70, 22.0%[0m
+15:15:22.245395 IN Elapsed: 0s
+15:15:22.245395 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:22.245395 [91m                            $/progress: backgroundIndexProgress REPORT, 16/70, 22.0%[0m
+15:15:22.245395 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:22.245845 OUT Elapsed: 0s
+15:15:22.284873 IN Elapsed: 39.4784ms
+15:15:22.284873 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:22.284873 [91m                            $/progress: backgroundIndexProgress REPORT, 17/70, 24.0%[0m
+15:15:22.285379 IN Elapsed: 0s
+15:15:22.285379 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:22.285379 [91m                            $/progress: backgroundIndexProgress REPORT, 17/70, 24.0%[0m
+15:15:22.285660 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:22.285660 OUT Elapsed: 0s
+15:15:23.460133 IN Elapsed: 1.1747437s
+15:15:23.460133 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:23.463144 [91m                            $/progress: backgroundIndexProgress REPORT, 18/70, 25.0%[0m
+15:15:23.463144 IN Elapsed: 0s
+15:15:23.463144 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:23.463144 [91m                            $/progress: backgroundIndexProgress REPORT, 18/70, 25.0%[0m
+15:15:23.463144 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:23.463659 OUT Elapsed: 514.5µs
+15:15:23.532526 IN Elapsed: 69.3818ms
+15:15:23.542656 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:23.543499 [91m                            $/progress: backgroundIndexProgress REPORT, 19/70, 27.0%[0m
+15:15:23.543499 IN Elapsed: 0s
+15:15:23.543499 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:23.543499 [91m                            $/progress: backgroundIndexProgress REPORT, 19/70, 27.0%[0m
+15:15:23.543499 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:23.544023 OUT Elapsed: 0s
+15:15:23.587784 IN Elapsed: 44.2852ms
+15:15:23.587784 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:23.587784 [91m                            $/progress: backgroundIndexProgress REPORT, 20/70, 28.0%[0m
+15:15:23.587784 IN Elapsed: 0s
+15:15:23.587784 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:23.587784 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:23.588290 OUT Elapsed: 506.1µs
+15:15:23.588290 [91m                            $/progress: backgroundIndexProgress REPORT, 20/70, 28.0%[0m
+15:15:23.588344 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:23.588344 OUT Elapsed: 0s
+15:15:25.433306 IN Elapsed: 1.8449456s
+15:15:25.433306 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:25.433306 [91m                            $/progress: backgroundIndexProgress REPORT, 21/70, 30.0%[0m
+15:15:25.433306 IN Elapsed: 0s
+15:15:25.433306 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:25.433306 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:25.433306 OUT Elapsed: 0s
+15:15:25.433306 [91m                            $/progress: backgroundIndexProgress REPORT, 21/70, 30.0%[0m
+15:15:25.433841 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:25.433841 OUT Elapsed: 0s
+15:15:25.628923 IN Elapsed: 195.0805ms
+15:15:25.632055 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:25.632055 [91m                            $/progress: backgroundIndexProgress REPORT, 22/70, 31.0%[0m
+15:15:25.632055 IN Elapsed: 0s
+15:15:25.632055 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:25.632055 [91m                            $/progress: backgroundIndexProgress REPORT, 22/70, 31.0%[0m
+15:15:25.632055 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:25.632582 OUT Elapsed: 0s
+15:15:25.632582 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:25.632582 OUT Elapsed: 0s
+15:15:25.797565 IN Elapsed: 164.9823ms
+15:15:25.797565 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:25.797565 [91m                            $/progress: backgroundIndexProgress REPORT, 23/70, 32.0%[0m
+15:15:25.797565 IN Elapsed: 0s
+15:15:25.797565 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:25.798072 [91m                            $/progress: backgroundIndexProgress REPORT, 23/70, 32.0%[0m
+15:15:25.798093 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:25.798093 OUT Elapsed: 0s
+15:15:25.798093 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:25.798093 OUT Elapsed: 0s
+15:15:27.248002 IN Elapsed: 1.4498956s
+15:15:27.248002 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:27.248002 [91m                            $/progress: backgroundIndexProgress REPORT, 24/70, 34.0%[0m
+15:15:27.248002 IN Elapsed: 0s
+15:15:27.248002 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:27.248508 [91m                            $/progress: backgroundIndexProgress REPORT, 24/70, 34.0%[0m
+15:15:27.248508 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:27.248508 OUT Elapsed: 0s
+15:15:27.276514 IN Elapsed: 28.0056ms
+15:15:27.284093 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:27.284093 [91m                            $/progress: backgroundIndexProgress REPORT, 25/70, 35.0%[0m
+15:15:27.284093 IN Elapsed: 0s
+15:15:27.284093 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:27.284093 [91m                            $/progress: backgroundIndexProgress REPORT, 25/70, 35.0%[0m
+15:15:27.284093 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:27.284620 OUT Elapsed: 527.5µs
+15:15:27.284620 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:27.284620 OUT Elapsed: 0s
+15:15:27.534309 IN Elapsed: 249.6865ms
+15:15:27.534309 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:27.534309 [91m                            $/progress: backgroundIndexProgress REPORT, 26/70, 37.0%[0m
+15:15:27.534309 IN Elapsed: 0s
+15:15:27.534309 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:27.534309 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:27.534889 OUT Elapsed: 0s
+15:15:27.534814 [91m                            $/progress: backgroundIndexProgress REPORT, 26/70, 37.0%[0m
+15:15:27.534889 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:27.534889 OUT Elapsed: 0s
+15:15:29.041342 IN Elapsed: 1.5064397s
+15:15:29.041342 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:29.041342 [91m                            $/progress: backgroundIndexProgress REPORT, 27/70, 38.0%[0m
+15:15:29.041342 IN Elapsed: 0s
+15:15:29.041342 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:29.041342 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:29.041342 OUT Elapsed: 0s
+15:15:29.041342 [91m                            $/progress: backgroundIndexProgress REPORT, 27/70, 38.0%[0m
+15:15:29.041342 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:29.041895 OUT Elapsed: 552.6µs
+15:15:30.276401 IN Elapsed: 1.2350476s
+15:15:30.276401 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:30.276401 [91m                            $/progress: backgroundIndexProgress REPORT, 28/70, 40.0%[0m
+15:15:30.276401 IN Elapsed: 0s
+15:15:30.276401 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:30.276401 [91m                            $/progress: backgroundIndexProgress REPORT, 28/70, 40.0%[0m
+15:15:30.276401 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:30.276934 OUT Elapsed: 0s
+15:15:30.276934 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:30.276934 OUT Elapsed: 0s
+15:15:30.741613 IN Elapsed: 464.6745ms
+15:15:30.741613 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:30.741613 [91m                            $/progress: backgroundIndexProgress REPORT, 29/70, 41.0%[0m
+15:15:30.741613 IN Elapsed: 0s
+15:15:30.742136 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:30.742136 [91m                            $/progress: backgroundIndexProgress REPORT, 29/70, 41.0%[0m
+15:15:30.742410 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:30.742410 OUT Elapsed: 0s
+15:15:31.411079 IN Elapsed: 668.937ms
+15:15:31.411079 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:31.411079 [91m                            $/progress: backgroundIndexProgress REPORT, 30/70, 42.0%[0m
+15:15:31.411079 IN Elapsed: 0s
+15:15:31.411079 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:31.411079 [91m                            $/progress: backgroundIndexProgress REPORT, 30/70, 42.0%[0m
+15:15:31.411079 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:31.411613 OUT Elapsed: 0s
+15:15:31.411613 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:31.411613 OUT Elapsed: 0s
+15:15:32.748990 IN Elapsed: 1.3373645s
+15:15:32.748990 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:32.748990 [91m                            $/progress: backgroundIndexProgress REPORT, 31/70, 44.0%[0m
+15:15:32.750498 IN Elapsed: 1.5084ms
+15:15:32.750498 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:32.750498 [91m                            $/progress: backgroundIndexProgress REPORT, 31/70, 44.0%[0m
+15:15:32.751499 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:32.751783 OUT Elapsed: 0s
+15:15:34.366034 IN Elapsed: 1.6145206s
+15:15:34.366034 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:34.366034 [91m                            $/progress: backgroundIndexProgress REPORT, 32/70, 45.0%[0m
+15:15:34.366034 IN Elapsed: 0s
+15:15:34.366034 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:34.366034 OUT Elapsed: 0s
+15:15:34.366034 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:34.366560 [91m                            $/progress: backgroundIndexProgress REPORT, 32/70, 45.0%[0m
+15:15:34.366560 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:34.366560 OUT Elapsed: 0s
+15:15:34.536457 IN Elapsed: 169.8951ms
+15:15:34.536457 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:34.536457 [91m                            $/progress: backgroundIndexProgress REPORT, 33/70, 47.0%[0m
+15:15:34.536457 IN Elapsed: 0s
+15:15:34.536457 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:34.536457 [91m                            $/progress: backgroundIndexProgress REPORT, 33/70, 47.0%[0m
+15:15:34.536963 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:34.536963 OUT Elapsed: 0s
+15:15:34.578258 IN Elapsed: 41.801ms
+15:15:34.578258 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:34.578258 [91m                            $/progress: backgroundIndexProgress REPORT, 34/70, 48.0%[0m
+15:15:34.578258 IN Elapsed: 0s
+15:15:34.578258 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:34.578258 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:34.578258 OUT Elapsed: 0s
+15:15:34.578763 [91m                            $/progress: backgroundIndexProgress REPORT, 34/70, 48.0%[0m
+15:15:34.578845 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:34.578845 OUT Elapsed: 0s
+15:15:36.615580 IN Elapsed: 2.0367163s
+15:15:36.615580 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:36.615580 [91m                            $/progress: backgroundIndexProgress REPORT, 35/70, 50.0%[0m
+15:15:36.615580 IN Elapsed: 0s
+15:15:36.615580 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:36.615580 [91m                            $/progress: backgroundIndexProgress REPORT, 35/70, 50.0%[0m
+15:15:36.615580 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:36.616106 OUT Elapsed: 0s
+15:15:36.616106 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:36.616106 OUT Elapsed: 0s
+15:15:38.114970 IN Elapsed: 1.4988503s
+15:15:38.114970 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:38.114970 [91m                            $/progress: backgroundIndexProgress REPORT, 36/70, 51.0%[0m
+15:15:38.114970 IN Elapsed: 0s
+15:15:38.114970 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:38.114970 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:38.115499 [91m                            $/progress: backgroundIndexProgress REPORT, 36/70, 51.0%[0m
+15:15:38.115499 OUT Elapsed: 0s
+15:15:38.115499 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:38.115499 OUT Elapsed: 0s
+15:15:38.578002 IN Elapsed: 462.4981ms
+15:15:38.578002 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:38.578002 [91m                            $/progress: backgroundIndexProgress REPORT, 37/70, 52.0%[0m
+15:15:38.578002 IN Elapsed: 0s
+15:15:38.578002 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:38.578002 [91m                            $/progress: backgroundIndexProgress REPORT, 37/70, 52.0%[0m
+15:15:38.578507 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:38.578507 OUT Elapsed: 0s
+15:15:38.578507 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:38.578507 OUT Elapsed: 0s
+15:15:38.616884 IN Elapsed: 38.3769ms
+15:15:38.618200 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:38.618200 [91m                            $/progress: backgroundIndexProgress REPORT, 38/70, 54.0%[0m
+15:15:38.618200 IN Elapsed: 0s
+15:15:38.618200 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:38.618200 [91m                            $/progress: backgroundIndexProgress REPORT, 38/70, 54.0%[0m
+15:15:38.618200 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:38.618200 OUT Elapsed: 0s
+15:15:38.965513 IN Elapsed: 347.3099ms
+15:15:38.965513 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:38.965513 [91m                            $/progress: backgroundIndexProgress REPORT, 39/70, 55.0%[0m
+15:15:38.965513 IN Elapsed: 0s
+15:15:38.965513 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:38.965513 [91m                            $/progress: backgroundIndexProgress REPORT, 39/70, 55.0%[0m
+15:15:38.965513 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:38.966064 OUT Elapsed: 0s
+15:15:38.966064 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:38.966064 OUT Elapsed: 0s
+15:15:40.309267 IN Elapsed: 1.3431903s
+15:15:40.309823 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:40.309823 [91m                            $/progress: backgroundIndexProgress REPORT, 40/70, 57.0%[0m
+15:15:40.309823 IN Elapsed: 0s
+15:15:40.309823 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:40.309823 [91m                            $/progress: backgroundIndexProgress REPORT, 40/70, 57.0%[0m
+15:15:40.310329 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:40.310329 OUT Elapsed: 0s
+15:15:41.633871 IN Elapsed: 1.3240369s
+15:15:41.633871 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:41.633871 [91m                            $/progress: backgroundIndexProgress REPORT, 41/70, 58.0%[0m
+15:15:41.634870 IN Elapsed: 0s
+15:15:41.634870 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:41.634870 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:41.634870 OUT Elapsed: 0s
+15:15:41.634870 [91m                            $/progress: backgroundIndexProgress REPORT, 41/70, 58.0%[0m
+15:15:41.634870 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:41.634870 OUT Elapsed: 0s
+15:15:43.133475 IN Elapsed: 1.4985922s
+15:15:43.133475 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:43.133475 [91m                            $/progress: backgroundIndexProgress REPORT, 42/70, 60.0%[0m
+15:15:43.133475 IN Elapsed: 0s
+15:15:43.133475 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:43.133475 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:43.133999 OUT Elapsed: 10.9µs
+15:15:43.133999 [91m                            $/progress: backgroundIndexProgress REPORT, 42/70, 60.0%[0m
+15:15:43.133999 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:43.133999 OUT Elapsed: 0s
+15:15:43.174274 IN Elapsed: 40.2748ms
+15:15:43.174274 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:43.174274 [91m                            $/progress: backgroundIndexProgress REPORT, 43/70, 61.0%[0m
+15:15:43.174274 IN Elapsed: 0s
+15:15:43.174274 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:43.174274 [91m                            $/progress: backgroundIndexProgress REPORT, 43/70, 61.0%[0m
+15:15:43.174274 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:43.174779 OUT Elapsed: 0s
+15:15:43.385644 IN Elapsed: 211.3679ms
+15:15:43.385644 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:43.385644 [91m                            $/progress: backgroundIndexProgress REPORT, 44/70, 62.0%[0m
+15:15:43.385644 IN Elapsed: 0s
+15:15:43.385644 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:43.386149 [91m                            $/progress: backgroundIndexProgress REPORT, 44/70, 62.0%[0m
+15:15:43.386149 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:43.386209 OUT Elapsed: 0s
+15:15:43.386209 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:43.386209 OUT Elapsed: 0s
+15:15:43.449415 IN Elapsed: 63.2058ms
+15:15:43.449415 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:43.449415 [91m                            $/progress: backgroundIndexProgress REPORT, 45/70, 64.0%[0m
+15:15:43.449415 IN Elapsed: 0s
+15:15:43.449415 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:43.449415 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:43.449957 [91m                            $/progress: backgroundIndexProgress REPORT, 45/70, 64.0%[0m
+15:15:43.449920 OUT Elapsed: 505µs
+15:15:43.449957 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:43.449957 OUT Elapsed: 0s
+15:15:44.893361 IN Elapsed: 1.4433906s
+15:15:44.893361 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:44.893361 [91m                            $/progress: backgroundIndexProgress REPORT, 46/70, 65.0%[0m
+15:15:44.893361 IN Elapsed: 0s
+15:15:44.893361 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:44.893361 [91m                            $/progress: backgroundIndexProgress REPORT, 46/70, 65.0%[0m
+15:15:44.893361 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:44.893886 OUT Elapsed: 21.1µs
+15:15:44.893886 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:44.893886 OUT Elapsed: 0s
+15:15:46.262215 IN Elapsed: 1.3683168s
+15:15:46.262215 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:46.262215 [91m                            $/progress: backgroundIndexProgress REPORT, 47/70, 67.0%[0m
+15:15:46.262215 IN Elapsed: 0s
+15:15:46.262215 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:46.262215 [91m                            $/progress: backgroundIndexProgress REPORT, 47/70, 67.0%[0m
+15:15:46.262748 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:46.266264 OUT Elapsed: 0s
+15:15:47.688782 IN Elapsed: 1.4260206s
+15:15:47.688782 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:47.688782 [91m                            $/progress: backgroundIndexProgress REPORT, 48/70, 68.0%[0m
+15:15:47.688782 IN Elapsed: 0s
+15:15:47.688782 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:47.688782 [91m                            $/progress: backgroundIndexProgress REPORT, 48/70, 68.0%[0m
+15:15:47.688782 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:47.689286 OUT Elapsed: 0s
+15:15:47.689442 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:47.689442 OUT Elapsed: 0s
+15:15:48.239579 IN Elapsed: 550.288ms
+15:15:48.239579 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:48.239579 [91m                            $/progress: backgroundIndexProgress REPORT, 49/70, 70.0%[0m
+15:15:48.239579 IN Elapsed: 0s
+15:15:48.239579 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:48.240084 [91m                            $/progress: backgroundIndexProgress REPORT, 49/70, 70.0%[0m
+15:15:48.239579 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:48.240108 OUT Elapsed: 0s
+15:15:48.240108 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:48.240108 OUT Elapsed: 0s
+15:15:48.717416 IN Elapsed: 477.3031ms
+15:15:48.717416 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:48.717416 [91m                            $/progress: backgroundIndexProgress REPORT, 50/70, 71.0%[0m
+15:15:48.717416 IN Elapsed: 0s
+15:15:48.717416 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:48.717416 [91m                            $/progress: backgroundIndexProgress REPORT, 50/70, 71.0%[0m
+15:15:48.717921 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:48.717921 OUT Elapsed: 0s
+15:15:48.922231 IN Elapsed: 204.3081ms
+15:15:48.922231 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:48.922231 [91m                            $/progress: backgroundIndexProgress REPORT, 51/70, 72.0%[0m
+15:15:48.922231 IN Elapsed: 0s
+15:15:48.922231 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:48.922231 [91m                            $/progress: backgroundIndexProgress REPORT, 51/70, 72.0%[0m
+15:15:48.922231 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:48.922760 OUT Elapsed: 0s
+15:15:48.922760 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:48.922760 OUT Elapsed: 0s
+15:15:48.962586 IN Elapsed: 39.8256ms
+15:15:48.962586 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:48.962586 [91m                            $/progress: backgroundIndexProgress REPORT, 52/70, 74.0%[0m
+15:15:48.962586 IN Elapsed: 0s
+15:15:48.962586 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:48.962586 OUT Elapsed: 0s
+15:15:48.962586 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:48.963101 [91m                            $/progress: backgroundIndexProgress REPORT, 52/70, 74.0%[0m
+15:15:48.963101 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:48.963101 OUT Elapsed: 0s
+15:15:49.170314 IN Elapsed: 207.2113ms
+15:15:49.170314 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:49.170314 [91m                            $/progress: backgroundIndexProgress REPORT, 53/70, 75.0%[0m
+15:15:49.170314 IN Elapsed: 0s
+15:15:49.170314 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:49.170314 [91m                            $/progress: backgroundIndexProgress REPORT, 53/70, 75.0%[0m
+15:15:49.170902 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:49.170902 OUT Elapsed: 0s
+15:15:49.170902 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:49.170902 OUT Elapsed: 0s
+15:15:49.215707 IN Elapsed: 44.8052ms
+15:15:49.215707 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:49.216726 [91m                            $/progress: backgroundIndexProgress REPORT, 54/70, 77.0%[0m
+15:15:49.217731 IN Elapsed: 1.005ms
+15:15:49.217731 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:49.217731 [91m                            $/progress: backgroundIndexProgress REPORT, 54/70, 77.0%[0m
+15:15:49.217988 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:49.218577 OUT Elapsed: 83.9µs
+15:15:49.327399 IN Elapsed: 109.667ms
+15:15:49.327691 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:49.327691 [91m                            $/progress: backgroundIndexProgress REPORT, 55/70, 78.0%[0m
+15:15:49.327691 IN Elapsed: 0s
+15:15:49.327691 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:49.327691 [91m                            $/progress: backgroundIndexProgress REPORT, 55/70, 78.0%[0m
+15:15:49.327691 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:49.328197 OUT Elapsed: 505.5µs
+15:15:49.328215 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:49.328215 OUT Elapsed: 0s
+15:15:49.377116 IN Elapsed: 48.9004ms
+15:15:49.377116 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:49.377116 [91m                            $/progress: backgroundIndexProgress REPORT, 56/70, 80.0%[0m
+15:15:49.377116 IN Elapsed: 0s
+15:15:49.377116 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:49.377116 [91m                            $/progress: backgroundIndexProgress REPORT, 56/70, 80.0%[0m
+15:15:49.377621 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:49.377696 OUT Elapsed: 0s
+15:15:49.414470 IN Elapsed: 36.849ms
+15:15:49.414470 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:49.414470 [91m                            $/progress: backgroundIndexProgress REPORT, 57/70, 81.0%[0m
+15:15:49.414470 IN Elapsed: 0s
+15:15:49.414470 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:49.414470 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:49.414470 [91m                            $/progress: backgroundIndexProgress REPORT, 57/70, 81.0%[0m
+15:15:49.414470 OUT Elapsed: 0s
+15:15:49.414470 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:49.414470 OUT Elapsed: 0s
+15:15:50.696493 IN Elapsed: 1.2820106s
+15:15:50.696753 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:50.696753 [91m                            $/progress: backgroundIndexProgress REPORT, 58/70, 82.0%[0m
+15:15:50.696753 IN Elapsed: 0s
+15:15:50.696753 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:50.696753 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:50.696753 OUT Elapsed: 0s
+15:15:50.696753 [91m                            $/progress: backgroundIndexProgress REPORT, 58/70, 82.0%[0m
+15:15:50.696753 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:50.697279 OUT Elapsed: 20.2µs
+15:15:50.878420 IN Elapsed: 181.6654ms
+15:15:50.878420 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:50.878420 [91m                            $/progress: backgroundIndexProgress REPORT, 59/70, 84.0%[0m
+15:15:50.878420 IN Elapsed: 0s
+15:15:50.878420 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:50.878420 OUT Elapsed: 0s
+15:15:50.878420 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:50.878946 [91m                            $/progress: backgroundIndexProgress REPORT, 59/70, 84.0%[0m
+15:15:50.878946 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:50.878946 OUT Elapsed: 0s
+15:15:50.924974 IN Elapsed: 46.0278ms
+15:15:50.924974 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:50.924974 [91m                            $/progress: backgroundIndexProgress REPORT, 60/70, 85.0%[0m
+15:15:50.924974 IN Elapsed: 0s
+15:15:50.924974 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:50.924974 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:50.924974 OUT Elapsed: 0s
+15:15:50.924974 [91m                            $/progress: backgroundIndexProgress REPORT, 60/70, 85.0%[0m
+15:15:50.925503 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:50.925503 OUT Elapsed: 0s
+15:15:51.283874 IN Elapsed: 358.3674ms
+15:15:51.283874 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:51.283874 [91m                            $/progress: backgroundIndexProgress REPORT, 61/70, 87.0%[0m
+15:15:51.283874 IN Elapsed: 0s
+15:15:51.283874 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:51.283874 [91m                            $/progress: backgroundIndexProgress REPORT, 61/70, 87.0%[0m
+15:15:51.284379 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:51.284444 OUT Elapsed: 0s
+15:15:52.576892 IN Elapsed: 1.293007s
+15:15:52.576892 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:52.576892 [91m                            $/progress: backgroundIndexProgress REPORT, 62/70, 88.0%[0m
+15:15:52.576892 IN Elapsed: 0s
+15:15:52.576892 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:52.576892 [91m                            $/progress: backgroundIndexProgress REPORT, 62/70, 88.0%[0m
+15:15:52.577397 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:52.577465 OUT Elapsed: 0s
+15:15:54.246073 IN Elapsed: 1.6691659s
+15:15:54.246073 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:54.246073 [91m                            $/progress: backgroundIndexProgress REPORT, 63/70, 90.0%[0m
+15:15:54.246580 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:54.246670 IN Elapsed: 90.4µs
+15:15:54.246670 OUT Elapsed: 0s
+15:15:54.246670 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:54.246670 [91m                            $/progress: backgroundIndexProgress REPORT, 63/70, 90.0%[0m
+15:15:54.246670 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:54.246670 OUT Elapsed: 0s
+15:15:54.437825 IN Elapsed: 191.1534ms
+15:15:54.440425 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:54.440425 [91m                            $/progress: backgroundIndexProgress REPORT, 64/70, 91.0%[0m
+15:15:54.440425 IN Elapsed: 0s
+15:15:54.440425 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:54.440425 [91m                            $/progress: backgroundIndexProgress REPORT, 64/70, 91.0%[0m
+15:15:54.440933 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:54.440933 OUT Elapsed: 0s
+15:15:54.479561 IN Elapsed: 38.6274ms
+15:15:54.479561 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:54.479561 [91m                            $/progress: backgroundIndexProgress REPORT, 65/70, 92.0%[0m
+15:15:54.479561 IN Elapsed: 0s
+15:15:54.479561 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:54.479561 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:54.480156 OUT Elapsed: 0s
+15:15:54.480067 [91m                            $/progress: backgroundIndexProgress REPORT, 65/70, 92.0%[0m
+15:15:54.480156 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:54.480156 OUT Elapsed: 0s
+15:15:54.753739 IN Elapsed: 273.5805ms
+15:15:54.753739 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:54.753739 [91m                            $/progress: backgroundIndexProgress REPORT, 66/70, 94.0%[0m
+15:15:54.753739 IN Elapsed: 0s
+15:15:54.753739 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:54.753739 [91m                            $/progress: backgroundIndexProgress REPORT, 66/70, 94.0%[0m
+15:15:54.754244 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:54.754362 OUT Elapsed: 0s
+15:15:56.126350 IN Elapsed: 1.3720938s
+15:15:56.126350 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:56.126350 [91m                            $/progress: backgroundIndexProgress REPORT, 67/70, 95.0%[0m
+15:15:56.126350 IN Elapsed: 0s
+15:15:56.126350 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:56.126350 [91m                            $/progress: backgroundIndexProgress REPORT, 67/70, 95.0%[0m
+15:15:56.126350 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:56.126855 OUT Elapsed: 0s
+15:15:56.171257 IN Elapsed: 44.9059ms
+15:15:56.171257 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:56.171257 [91m                            $/progress: backgroundIndexProgress REPORT, 68/70, 97.0%[0m
+15:15:56.171257 IN Elapsed: 0s
+15:15:56.171257 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:56.171257 [91m                            $/progress: backgroundIndexProgress REPORT, 68/70, 97.0%[0m
+15:15:56.171784 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:56.171784 OUT Elapsed: 0s
+15:15:56.229420 IN Elapsed: 57.6351ms
+15:15:56.229420 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:56.229420 [91m                            $/progress: backgroundIndexProgress REPORT, 69/70, 98.0%[0m
+15:15:56.229420 IN Elapsed: 0s
+15:15:56.229420 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:56.229420 [91m                            $/progress: backgroundIndexProgress REPORT, 69/70, 98.0%[0m
+15:15:56.229924 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:56.229924 OUT Elapsed: 0s
+15:15:56.989115 IN Elapsed: 759.6879ms
+15:15:56.989115 [91mIDE     LS <-- Clangd NOTIF $/progress[0m
+15:15:56.989115 [91m                            $/progress: backgroundIndexProgress END [0m
+15:15:56.989115 [92mIDE <-- LS NOTIF $/progress[0m
+15:15:56.989620 OUT Elapsed: 505.6µs
+15:16:18.420790 IN Elapsed: 1m3.7453375s
+15:16:18.421789 [92mIDE --> LS REQU shutdown 5[0m
+15:16:18.424785 [91mIDE     LS --> Clangd REQU shutdown 6[0m
+15:16:18.424785 OUT Elapsed: 0s
+15:16:18.482459 IN Elapsed: 21.4931503s
+15:16:18.503366 [31mIDE     LS <-- Clangd RESP shutdown 6[0m
+15:16:18.574180 [32mIDE <-- LS RESP shutdown 5[0m
+15:16:18.575179 OUT Elapsed: 0s
+15:16:18.576853 IN Elapsed: 1.6744ms
+15:16:18.576853 [92mIDE --> LS NOTIF exit[0m
+15:16:18.577359 [91mIDE     LS --> Clangd NOTIF exit[0m
+15:16:18.577359 OUT Elapsed: 0s
+15:16:18.577359 [92m                 exit: Arduino Language Server is exiting.[0m
+15:16:18.577359 [91mIDE     LS --> Clangd NOTIF exit[0m
+15:16:18.579363 OUT Elapsed: 0s
