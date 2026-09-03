@@ -1,0 +1,21 @@
+V2 FIX SUMMARY
+==============
+
+1. Removed initFOC() before characteriseMotor().
+   SimpleFOC documents current-loop tuning/characterisation after motor.init()
+   and before motor.initFOC().
+
+2. AS5600 is checked independently but not linked to the motor during R/L
+   characterisation. The electrical test requires current sensing, not encoder
+   alignment.
+
+3. Added safe init-state guards so an early failure cannot call driver.disable()
+   on an uninitialised driver.
+
+4. Added compact STAGE= markers around every hardware/API stage.
+
+5. Each successful characterisation is printed immediately.
+
+6. Serial command accepts CR, LF, or CRLF.
+
+7. No Master firmware files are modified.
